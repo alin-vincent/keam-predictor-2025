@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        /* 1. LIGHT MODE (Default) */
+        :root {
+            --bg-base: #FFFFFF;
+            --bg-panel: #F4F7F9;
+            --card-bg: #FFFFFF;
+            --text-main: #1E293B;
+            --text-muted: #64748B;
+            --border: rgba(0, 0, 0, 0.08);
+            --accent: #475B75;
+            --accent-hover: #354559;
+            --nav-bg: rgba(255, 255, 255, 0.9);
+            
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+        }
+
+        /* 2. GREY MODE */
+        [data-theme="grey"] {
+            --bg-base: #F8FAFC;
+            --bg-panel: #E2E8F0;
+            --card-bg: #F1F5F9;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: rgba(0, 0, 0, 0.12);
+            --accent: #334155;
+            --accent-hover: #1E293B;
+            --nav-bg: rgba(248, 250, 252, 0.9);
+        }
+
+        /* 3. DARK MODE */
+        [data-theme="dark"] {
+            --bg-base: #140E0C;
+            --bg-panel: #0A0A0A;
+            --card-bg: #0F1115;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --border: rgba(255, 255, 255, 0.08);
+            --accent: #5C7599;
+            --accent-hover: #7591BA;
+            --nav-bg: rgba(20, 14, 12, 0.9);
+        }
+
+        html, body {
+            min-height: 100vh;
+            background-color: var(--bg-base);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-main);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        /* Top Nav */
+        .topnav {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--nav-bg);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            padding: 0 40px; height: 72px;
+            display: flex; align-items: center; justify-content: space-between;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .nav-brand {
+            font-size: 1.2rem; font-weight: 800; color: var(--text-main);
+            text-decoration: none; display: flex; align-items: center; gap: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-brand-dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
+
+        .new-search-btn {
+            padding: 10px 20px;
+            background: var(--card-bg);
+            color: var(--text-main); text-decoration: none;
+            border-radius: 100px; font-weight: 600; font-size: 13px;
+            border: 1px solid var(--border);
+            transition: all 0.2s;
+        }
+        .new-search-btn:hover { background: var(--bg-panel); }
+
+        .page-body {
+            max-width: 1200px; margin: 0 auto; padding: 60px 32px;
+        }
+
+        .result-heading {
+            font-size: clamp(2rem, 4vw, 3rem); font-weight: 800;
+            letter-spacing: -0.03em; margin-bottom: 16px;
+        }
+
+        .result-meta {
+            display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px;
+        }
+
+        .meta-chip {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 8px 16px; border-radius: 8px;
+            font-size: 13px; font-weight: 500; color: var(--text-muted);
+        }
+        .meta-chip strong { color: var(--text-main); margin-left: 4px; }
+
+        /* Filters */
+        .filter-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 24px; border-radius: 16px;
+            margin-bottom: 32px; display: flex; gap: 16px; align-items: flex-end;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+            flex-wrap: wrap; /* Allows wrapping on smaller screens */
+        }
+
+        .filter-group { display: flex; flex-direction: column; gap: 8px; min-width: 200px; flex: 1; }
+        .filter-group label { font-size: 12px; font-weight: 600; text-transform: uppercase; color: var(--text-muted); }
+        
+        .filter-select {
+            padding: 12px 16px; background: var(--bg-base);
+            border: 1px solid var(--border); border-radius: 8px;
+            color: var(--text-main); font-family: inherit; font-size: 14px;
+            outline: none; appearance: none;
+            transition: border-color 0.2s;
+            width: 100%;
+        }
+        .filter-select:focus { border-color: var(--accent); }
+
+        .filter-btn {
+            padding: 12px 24px; background: var(--accent); color: #fff;
+            border: none; border-radius: 8px; font-weight: 600;
+            cursor: pointer; transition: 0.2s; height: 45px;
+        }
+        .filter-btn:hover { background: var(--accent-hover); }
+
+        /* Table */
+        .table-wrap {
+            background: var(--card-bg); border: 1px solid var(--border);
+            border-radius: 16px; overflow: hidden;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        table { width: 100%; border-collapse: collapse; text-align: left; }
+        thead th {
+            padding: 20px 24px; font-size: 12px; font-weight: 600;
+            text-transform: uppercase; color: var(--text-muted);
+            border-bottom: 1px solid var(--border); background: var(--bg-panel);
+        }
+        tbody tr { border-bottom: 1px solid var(--border); transition: 0.2s; }
+        tbody tr:hover { background: var(--bg-panel); }
+        tbody td { padding: 20px 24px; vertical-align: middle; }
+
+        .college-name { font-weight: 600; font-size: 15px; margin-bottom: 4px; color: var(--text-main); }
+        .branch-name { font-size: 13px; color: var(--text-muted); }
+        .cutoff-val { font-size: 1.2rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-main); }
+
+        /* Probabilities */
+        .prob-container { width: 100%; max-width: 140px; }
+        .prob-header { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+        
+        .prob-bar-bg { width: 100%; height: 6px; background: var(--border); border-radius: 10px; overflow: hidden; }
+        .prob-bar-fill { height: 100%; border-radius: 10px; }
+
+        .status-high { color: var(--success); }
+        .status-high .prob-bar-fill { background: var(--success); box-shadow: 0 0 10px var(--success); }
+        
+        .status-med { color: var(--warning); }
+        .status-med .prob-bar-fill { background: var(--warning); box-shadow: 0 0 10px var(--warning); }
+        
+        .status-low { color: var(--danger); }
+        .status-low .prob-bar-fill { background: var(--danger); box-shadow: 0 0 10px var(--danger); }
+
+        @media (max-width: 768px) {
+            .filter-card { flex-direction: column; align-items: stretch; }
+            .filter-btn { width: 100%; }
+            thead th:nth-child(3) { display: none; }
+            tbody td:nth-child(3) { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="topnav">
+    <a href="/" class="nav-brand"><div class="nav-brand-dot"></div> Predictor</a>
+    <a href="/" class="new-search-btn">New Search</a>
+</nav>
+
+<div class="page-body">
+    <h1 class="result-heading">Your Matches</h1>
+    <div class="result-meta">
+        <div class="meta-chip">Rank <strong>{{ rank }}</strong></div>
+        <div class="meta-chip">Branch <strong>{{ branch }}</strong></div>
+        <div class="meta-chip">Category <strong>{{ cat }}</strong></div>
+    </div>
+
+    <div class="filter-card">
+        <form action="/predict" method="POST" style="display:flex; width: 100%; gap: 16px; align-items: flex-end; flex-wrap: wrap;">
+            <input type="hidden" name="exam_type" value="{{ exam_type }}">
+            <input type="hidden" name="rank" value="{{ rank }}">
+            <input type="hidden" name="category" value="{{ cat }}">
+            <input type="hidden" name="branch" value="{{ branch }}">
+
+            <div class="filter-group">
+                <label>Filter by District</label>
+                <select name="district" class="filter-select">
+                    <option value="All">All Districts</option>
+                    {% for dist in districts %}
+                    <option value="{{ dist }}" {% if dist == selected_district %}selected{% endif %}>{{ dist }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Filter by Type</label>
+                <select name="type" class="filter-select">
+                    <option value="All">All Types</option>
+                    {% for t in types %}
+                    <option value="{{ t }}" {% if t == selected_type %}selected{% endif %}>{{ t }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <button type="submit" class="filter-btn">Apply Filters</button>
+        </form>
+    </div>
+
+    {% if colleges %}
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 50px; text-align: center;">#</th>
+                    <th>College</th>
+                    <th>Branch</th>
+                    <th>Last Cutoff</th>
+                    <th>Probability</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for college in colleges %}
+                <tr>
+                    <td style="text-align: center; color: var(--text-muted); font-weight: 700; font-size: 13px;">
+                        {{ loop.index }}
+                    </td>
+                    <td>
+                        <div class="college-name">{{ college.College_Name }}</div>
+                        <div class="branch-name">{{ college.Type }} &bull; {{ college.District }}</div>
+                    </td>
+                    <td><div class="branch-name">{{ college.Branch }}</div></td>
+                    <td>
+                        {% set cutoff = college[cat]|int %}
+                        {% if cutoff >= 999999 or cutoff == 0 %}
+                            <span style="color:var(--text-muted); font-size:13px;">No data</span>
+                        {% else %}
+                            <span class="cutoff-val">{{ cutoff }}</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if college.probability is defined %}
+                            {% set p = college.probability %}
+                            {% if p >= 80 %}
+                                <div class="prob-container status-high">
+                                    <div class="prob-header"><span>Likely</span> <span>{{ p }}%</span></div>
+                                    <div class="prob-bar-bg"><div class="prob-bar-fill" style="width:{{ p }}%"></div></div>
+                                </div>
+                            {% elif p >= 50 %}
+                                <div class="prob-container status-med">
+                                    <div class="prob-header"><span>Possible</span> <span>{{ p }}%</span></div>
+                                    <div class="prob-bar-bg"><div class="prob-bar-fill" style="width:{{ p }}%"></div></div>
+                                </div>
+                            {% else %}
+                                <div class="prob-container status-low">
+                                    <div class="prob-header"><span>Unlikely</span> <span>{{ p }}%</span></div>
+                                    <div class="prob-bar-bg"><div class="prob-bar-fill" style="width:{{ p }}%"></div></div>
+                                </div>
+                            {% endif %}
+                        {% else %}
+                            <span style="color:var(--text-muted); font-size:13px;">N/A</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <div style="text-align: center; padding: 60px; color: var(--text-muted);">
+        <h2>No Results Found</h2>
+        <p>Try adjusting your search filters.</p>
+    </div>
+    {% endif %}
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Look for the saved theme from the index page
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+    });
+</script>
+
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        /* 1. LIGHT MODE (Default) - Matching Image 1 */
+        :root {
+            --bg-base: #FFFFFF;
+            --bg-panel: #F4F7F9; /* Faint cool grey/blue for contrast */
+            --card-bg: #FFFFFF;
+            --text-main: #1E293B;
+            --text-muted: #64748B;
+            --border: rgba(0, 0, 0, 0.08);
+            --accent: #475B75; /* Slate blue from your button */
+            --accent-hover: #354559;
+            --nav-bg: rgba(255, 255, 255, 0.9);
+            
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+        }
+
+        /* 2. GREY MODE - Matching Image 2 */
+        [data-theme="grey"] {
+            --bg-base: #F8FAFC;
+            --bg-panel: #E2E8F0;
+            --card-bg: #F1F5F9;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: rgba(0, 0, 0, 0.12);
+            --accent: #334155;
+            --accent-hover: #1E293B;
+            --nav-bg: rgba(248, 250, 252, 0.9);
+        }
+
+        /* 3. DARK MODE - Matching Image 3 */
+        [data-theme="dark"] {
+            --bg-base: #140E0C; /* The warm dark tint from the left side */
+            --bg-panel: #0A0A0A; /* The deep black from the right side */
+            --card-bg: #0F1115;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --border: rgba(255, 255, 255, 0.08);
+            --accent: #5C7599; /* Lightened slate blue for dark mode contrast */
+            --accent-hover: #7591BA;
+            --nav-bg: rgba(20, 14, 12, 0.9);
+        }
+
+        html, body {
+            min-height: 100vh;
+            background-color: var(--bg-base);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-main);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        /* Top Nav */
+        .topnav {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--nav-bg);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            padding: 0 40px; height: 72px;
+            display: flex; align-items: center; justify-content: space-between;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .nav-brand {
+            font-size: 1.2rem; font-weight: 800; color: var(--text-main);
+            text-decoration: none; display: flex; align-items: center; gap: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-brand-dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
+
+        .new-search-btn {
+            padding: 10px 20px;
+            background: var(--card-bg);
+            color: var(--text-main); text-decoration: none;
+            border-radius: 100px; font-weight: 600; font-size: 13px;
+            border: 1px solid var(--border);
+            transition: all 0.2s;
+        }
+        .new-search-btn:hover { background: var(--bg-panel); }
+
+        .page-body {
+            max-width: 1200px; margin: 0 auto; padding: 60px 32px;
+        }
+
+        .result-heading {
+            font-size: clamp(2rem, 4vw, 3rem); font-weight: 800;
+            letter-spacing: -0.03em; margin-bottom: 16px;
+        }
+
+        .result-meta {
+            display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px;
+        }
+
+        .meta-chip {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 8px 16px; border-radius: 8px;
+            font-size: 13px; font-weight: 500; color: var(--text-muted);
+        }
+        .meta-chip strong { color: var(--text-main); margin-left: 4px; }
+
+        /* Filters */
+        .filter-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 24px; border-radius: 16px;
+            margin-bottom: 32px; display: flex; gap: 16px; align-items: flex-end;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .filter-group { display: flex; flex-direction: column; gap: 8px; min-width: 200px; }
+        .filter-group label { font-size: 12px; font-weight: 600; text-transform: uppercase; color: var(--text-muted); }
+        
+        .filter-select {
+            padding: 12px 16px; background: var(--bg-base);
+            border: 1px solid var(--border); border-radius: 8px;
+            color: var(--text-main); font-family: inherit; font-size: 14px;
+            outline: none; appearance: none;
+            transition: border-color 0.2s;
+        }
+        .filter-select:focus { border-color: var(--accent); }
+
+        .filter-btn {
+            padding: 12px 24px; background: var(--accent); color: #fff;
+            border: none; border-radius: 8px; font-weight: 600;
+            cursor: pointer; transition: 0.2s;
+        }
+        .filter-btn:hover { background: var(--accent-hover); }
+
+        /* Table */
+        .table-wrap {
+            background: var(--card-bg); border: 1px solid var(--border);
+            border-radius: 16px; overflow: hidden;
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        table { width: 100%; border-collapse: collapse; text-align: left; }
+        thead th {
+            padding: 20px 24px; font-size: 12px; font-weight: 600;
+            text-transform: uppercase; color: var(--text-muted);
+            border-bottom: 1px solid var(--border); background: var(--bg-panel);
+        }
+        tbody tr { border-bottom: 1px solid var(--border); transition: 0.2s; }
+        tbody tr:hover { background: var(--bg-panel); }
+        tbody td { padding: 20px 24px; vertical-align: middle; }
+
+        .college-name { font-weight: 600; font-size: 15px; margin-bottom: 4px; color: var(--text-main); }
+        .branch-name { font-size: 13px; color: var(--text-muted); }
+        .cutoff-val { font-size: 1.2rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-main); }
+
+        /* Probabilities */
+        .prob-container { width: 100%; max-width: 140px; }
+        .prob-header { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+        
+        .prob-bar-bg { width: 100%; height: 6px; background: var(--border); border-radius: 10px; overflow: hidden; }
+        .prob-bar-fill { height: 100%; border-radius: 10px; }
+
+        .status-high { color: var(--success); }
+        .status-high .prob-bar-fill { background: var(--success); box-shadow: 0 0 10px var(--success); }
+        
+        .status-med { color: var(--warning); }
+        .status-med .prob-bar-fill { background: var(--warning); box-shadow: 0 0 10px var(--warning); }
+        
+        .status-low { color: var(--danger); }
+        .status-low .prob-bar-fill { background: var(--danger); box-shadow: 0 0 10px var(--danger); }
+
+        @media (max-width: 768px) {
+            .filter-card { flex-direction: column; align-items: stretch; }
+            thead th:nth-child(3) { display: none; }
+            tbody td:nth-child(3) { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="topnav">
+    <a href="/" class="nav-brand"><div class="nav-brand-dot"></div> Predictor</a>
+    <a href="/" class="new-search-btn">New Search</a>
+</nav>
+
+<div class="page-body">
+    <h1 class="result-heading">Your Matches</h1>
+    <div class="result-meta">
+        <div class="meta-chip">Rank <strong>{{ rank }}</strong></div>
+        <div class="meta-chip">Branch <strong>{{ branch }}</strong></div>
+        <div class="meta-chip">Category <strong>{{ cat }}</strong></div>
+    </div>
+
+    <div class="filter-card">
+        <form action="/predict" method="POST" style="display:contents;">
+            <input type="hidden" name="exam_type" value="{{ exam_type }}">
+            <input type="hidden" name="rank" value="{{ rank }}">
+            <input type="hidden" name="category" value="{{ cat }}">
+            <input type="hidden" name="branch" value="{{ branch }}">
+
+            <div class="filter-group">
+                <label>Filter by District</label>
+                <select name="district" class="filter-select">
+                    <option value="All">All Districts</option>
+                    {% for dist in districts %}
+                    <option value="{{ dist }}" {% if dist == selected_district %}selected{% endif %}>{{ dist }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <button type="submit" class="filter-btn">Apply Filter</button>
+        </form>
+    </div>
+
+    {% if colleges %}
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 50px; text-align: center;">#</th>
+                    <th>College</th>
+                    <th>Branch</th>
+                    <th>Last Cutoff</th>
+                    <th>Probability</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for college in colleges %}
+                <tr>
+                    <td style="text-align: center; color: var(--text-muted); font-weight: 700; font-size: 13px;">
+                        {{ loop.index }}
+                    </td>
+                    <td>
+                        <div class="college-name">{{ college.College_Name }}</div>
+                        <div class="branch-name">{{ college.Branch }}</div>
+                    </td>
+                    <td><div class="branch-name">{{ college.Branch }}</div></td>
+                    <td>
+                        {% set cutoff = college[cat]|int %}
+                        {% if cutoff >= 999999 or cutoff == 0 %}
+                            <span style="color:var(--text-muted); font-size:13px;">No data</span>
+                        {% else %}
+                            <span class="cutoff-val">{{ cutoff }}</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if college.probability is defined %}
+                            {% set p = college.probability %}
+                            {% if p >= 80 %}
+                                <div class="prob-container status-high">
+                                    <div class="prob-header"><span>Likely</span> <span>{{ p }}%</span></div>
+                                    <div class="prob-bar-bg"><div class="prob-bar-fill" style="width:{{ p }}%"></div></div>
+                                </div>
+                            {% elif p >= 50 %}
+                                <div class="prob-container status-med">
+                                    <div class="prob-header"><span>Possible</span> <span>{{ p }}%</span></div>
+                                    <div class="prob-bar-bg"><div class="prob-bar-fill" style="width:{{ p }}%"></div></div>
+                                </div>
+                            {% else %}
+                                <div class="prob-container status-low">
+                                    <div class="prob-header"><span>Unlikely</span> <span>{{ p }}%</span></div>
+                                    <div class="prob-bar-bg"><div class="prob-bar-fill" style="width:{{ p }}%"></div></div>
+                                </div>
+                            {% endif %}
+                        {% else %}
+                            <span style="color:var(--text-muted); font-size:13px;">N/A</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <div style="text-align: center; padding: 60px; color: var(--text-muted);">
+        <h2>No Results Found</h2>
+        <p>Try adjusting your search filters.</p>
+    </div>
+    {% endif %}
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Look for the saved theme from the index page
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+    });
+</script>
+
+</body>
+</html> -->
