@@ -21,7 +21,7 @@ def classify_college(row):
     # Upgraded with KEAM 3-letter codes for all major Govt/Aided colleges
     govt_keywords = ['government', 'govt.', 'govt ', 'sreekaryam', 'ramavarmapuram', 'barton hill', 'painavu', 'kariavattom', 'university college', 'college of engineering trivandrum', 'tve-', 'idk-', 'pkd-', 'wyd-', 'knr-', 'kke-', 'tcr-', 'trv-', 'kte-', 'kct-']
     aided_keywords = ['aided', 'tkm college', 'mar athanasius', 'nss college', 'mahatma gandhi college', 'mac-', 'nss-', 'tkm-']
-    cost_sharing_keywords = ['vadakara', 'cherthala', 'poonjar', 'chengannur', 'thalassery', 'kidangoor', 'perumon', 'pathanapuram', 'aranmula', 'kallooppara', 'trikaripur', 'munnar', 'pala', 'attingal', 'karunagappally', 'punnapra', 'sct-']
+    cost_sharing_keywords = ['vadakara', 'cherthala', 'poonjar', 'chengannur', 'thalassery', 'kidangoor', 'perumon', 'pathanapuram', 'aranmula', 'kallooppara', 'trikaripur', 'munnar', 'attingal', 'karunagappally', 'punnapra', 'sct-']
 
     c_type = 'Self-Financing'
     if any(k in name for k in govt_keywords): c_type = 'Government'
