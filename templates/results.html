@@ -10,6 +10,295 @@
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+        :root {
+            --bg-base: #FFFFFF;
+            --bg-panel: #F4F7F9;
+            --card-bg: #FFFFFF;
+            --text-main: #1E293B;
+            --text-muted: #64748B;
+            --border: rgba(0, 0, 0, 0.08);
+            --accent: #475B75;
+            --accent-hover: #354559;
+            --nav-bg: rgba(255, 255, 255, 0.9);
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+        }
+
+        [data-theme="grey"] {
+            --bg-base: #F8FAFC;
+            --bg-panel: #E2E8F0;
+            --card-bg: #F1F5F9;
+            --text-main: #0F172A;
+            --text-muted: #475569;
+            --border: rgba(0, 0, 0, 0.12);
+            --accent: #334155;
+            --accent-hover: #1E293B;
+            --nav-bg: rgba(248, 250, 252, 0.9);
+        }
+
+        [data-theme="dark"] {
+            --bg-base: #140E0C;
+            --bg-panel: #0A0A0A;
+            --card-bg: #0F1115;
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            --border: rgba(255, 255, 255, 0.08);
+            --accent: #5C7599;
+            --accent-hover: #7591BA;
+            --nav-bg: rgba(20, 14, 12, 0.9);
+        }
+
+        html, body {
+            min-height: 100vh;
+            background-color: var(--bg-base);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-main);
+            transition: background-color 0.3s ease, color 0.3s ease;
+            max-width: 100vw;
+            overflow-x: hidden;
+        }
+
+        /* Nav & Structure */
+        .topnav {
+            position: sticky; top: 0; z-index: 100;
+            background: var(--nav-bg);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            padding: 0 40px; height: 72px;
+            display: flex; align-items: center; justify-content: space-between;
+        }
+        .nav-brand { font-size: 1.2rem; font-weight: 800; color: var(--text-main); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        .nav-brand-dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
+        .new-search-btn { padding: 10px 20px; background: var(--card-bg); color: var(--text-main); text-decoration: none; border-radius: 100px; font-weight: 600; font-size: 13px; border: 1px solid var(--border); transition: 0.2s; }
+        .page-body { max-width: 1200px; margin: 0 auto; padding: 60px 32px; }
+        .result-heading { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 16px; }
+        .result-meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+        .meta-chip { background: var(--card-bg); border: 1px solid var(--border); padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 500; color: var(--text-muted); }
+        .meta-chip strong { color: var(--text-main); margin-left: 4px; }
+
+        /* Filter Card */
+        .filter-card { background: var(--card-bg); border: 1px solid var(--border); padding: 24px; border-radius: 16px; margin-bottom: 32px; display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
+        .filter-group { display: flex; flex-direction: column; gap: 8px; min-width: 200px; flex: 1; }
+        .filter-group label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.05em; }
+        .filter-select { padding: 12px 16px; background: var(--bg-base); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main); font-family: inherit; font-size: 14px; outline: none; transition: 0.2s; width: 100%; }
+        .filter-select:focus { border-color: var(--accent); }
+        .filter-btn { padding: 12px 24px; background: var(--accent); color: #fff; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.2s; height: 45px; }
+
+        /* Desktop Table Layout */
+        .results-container { width: 100%; }
+        .table-wrap { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+        table { width: 100%; border-collapse: collapse; text-align: left; }
+        thead th { padding: 20px 24px; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); border-bottom: 1px solid var(--border); background: var(--bg-panel); letter-spacing: 0.05em; }
+        tbody tr { border-bottom: 1px solid var(--border); transition: 0.2s; }
+        tbody tr:hover { background: var(--bg-panel); }
+        tbody td { padding: 20px 24px; vertical-align: middle; }
+
+        .college-name { font-weight: 700; font-size: 15px; color: var(--text-main); margin-bottom: 4px; line-height: 1.4; }
+        .branch-subtext { font-size: 13px; color: var(--text-muted); }
+        .cutoff-badge { font-family: monospace; font-size: 1.1rem; font-weight: 700; color: var(--text-main); }
+
+        /* Probability Bars */
+        .prob-wrapper { min-width: 140px; }
+        .prob-label { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; margin-bottom: 6px; }
+        .prob-track { width: 100%; height: 6px; background: var(--border); border-radius: 10px; overflow: hidden; }
+        .prob-fill { height: 100%; border-radius: 10px; transition: width 0.5s ease-out; }
+
+        .status-high { color: var(--success); }
+        .status-high .prob-fill { background: var(--success); }
+        .status-med { color: var(--warning); }
+        .status-med .prob-fill { background: var(--warning); }
+        .status-low { color: var(--danger); }
+        .status-low .prob-fill { background: var(--danger); }
+
+        /* MOBILE CARD VIEW (The Magic Part) */
+        @media (max-width: 768px) {
+            .topnav { padding: 0 20px; }
+            .page-body { padding: 30px 16px; }
+            .filter-card { flex-direction: column; align-items: stretch; padding: 16px; }
+            .filter-group { min-width: 100%; }
+
+            /* Turn table parts into blocks */
+            .table-wrap { border: none; background: transparent; }
+            thead { display: none; } /* Hide table headers on mobile */
+            
+            tbody { display: flex; flex-direction: column; gap: 16px; }
+            
+            tr { 
+                display: block; 
+                background: var(--card-bg); 
+                border: 1px solid var(--border) !important; 
+                border-radius: 16px; 
+                padding: 20px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            }
+
+            td { 
+                display: block; 
+                padding: 0 !important; 
+                border: none !important; 
+                margin-bottom: 12px; 
+            }
+
+            /* Labels for mobile data */
+            td::before {
+                content: attr(data-label);
+                display: block;
+                font-size: 10px;
+                font-weight: 800;
+                text-transform: uppercase;
+                color: var(--text-muted);
+                margin-bottom: 4px;
+                letter-spacing: 0.05em;
+            }
+
+            /* Hide label for College Name to keep it clean */
+            td:nth-child(2)::before { display: none; }
+            /* Hide Index number on mobile */
+            td:nth-child(1) { display: none; }
+
+            .college-name { font-size: 16px; margin-bottom: 8px; }
+            .prob-wrapper { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="topnav">
+    <a href="/" class="nav-brand"><div class="nav-brand-dot"></div> Predictor</a>
+    <a href="/" class="new-search-btn">New Search</a>
+</nav>
+
+<div class="page-body">
+    <h1 class="result-heading">Your Matches</h1>
+    <div class="result-meta">
+        <div class="meta-chip">Rank <strong>{{ rank }}</strong></div>
+        <div class="meta-chip">Branch <strong>{{ branch }}</strong></div>
+        <div class="meta-chip">Category <strong>{{ cat }}</strong></div>
+    </div>
+
+    <div class="filter-card">
+        <form action="/predict" method="POST" style="display:flex; width: 100%; gap: 16px; align-items: flex-end; flex-wrap: wrap;">
+            <input type="hidden" name="exam_type" value="{{ exam_type }}">
+            <input type="hidden" name="rank" value="{{ rank }}">
+            <input type="hidden" name="category" value="{{ cat }}">
+            <input type="hidden" name="branch" value="{{ branch }}">
+
+            <div class="filter-group">
+                <label>District</label>
+                <select name="district" class="filter-select">
+                    <option value="All">All Districts</option>
+                    {% for dist in districts %}
+                    <option value="{{ dist }}" {% if dist == selected_district %}selected{% endif %}>{{ dist }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Institution Type</label>
+                <select name="type" class="filter-select">
+                    <option value="All">All Types</option>
+                    {% for t in types %}
+                    <option value="{{ t }}" {% if t == selected_type %}selected{% endif %}>{{ t }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <button type="submit" class="filter-btn">Apply Filters</button>
+        </form>
+    </div>
+
+    {% if colleges %}
+    <div class="results-container">
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 60px; text-align: center;">#</th>
+                        <th>College & Details</th>
+                        <th>Selected Branch</th>
+                        <th>Last Cutoff</th>
+                        <th>Admission Probability</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for college in colleges %}
+                    <tr>
+                        <td data-label="Rank">{{ loop.index }}</td>
+                        <td data-label="College">
+                            <div class="college-name">{{ college.College_Name }}</div>
+                            <div class="branch-subtext">{{ college.Type }} &bull; {{ college.District }}</div>
+                        </td>
+                        <td data-label="Branch">
+                            <div class="branch-subtext">{{ college.Branch }}</div>
+                        </td>
+                        <td data-label="Last Cutoff">
+                            {% set cutoff = college[cat]|int %}
+                            {% if cutoff >= 999999 or cutoff == 0 %}
+                                <span class="branch-subtext">No Data</span>
+                            {% else %}
+                                <span class="cutoff-badge">{{ cutoff }}</span>
+                            {% endif %}
+                        </td>
+                        <td data-label="Probability">
+                            {% if college.probability is defined %}
+                                {% set p = college.probability %}
+                                {% set status_class = 'status-high' if p >= 80 else ('status-med' if p >= 50 else 'status-low') %}
+                                {% set status_text = 'Likely' if p >= 80 else ('Possible' if p >= 50 else 'Unlikely') %}
+                                
+                                <div class="prob-wrapper {{ status_class }}">
+                                    <div class="prob-label">
+                                        <span>{{ status_text }}</span>
+                                        <span>{{ p }}%</span>
+                                    </div>
+                                    <div class="prob-track">
+                                        <div class="prob-fill" style="width: {{ p }}%"></div>
+                                    </div>
+                                </div>
+                            {% else %}
+                                <span class="branch-subtext">N/A</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    {% else %}
+    <div style="text-align: center; padding: 80px 20px; background: var(--card-bg); border-radius: 16px; border: 1px solid var(--border);">
+        <h2 style="margin-bottom: 8px;">No Matches Found</h2>
+        <p style="color: var(--text-muted);">Try selecting different districts or institution types.</p>
+    </div>
+    {% endif %}
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+    });
+</script>
+
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
         /* 1. LIGHT MODE (Default) */
         :root {
             --bg-base: #FFFFFF;
@@ -310,7 +599,7 @@
 </script>
 
 </body>
-</html>
+</html> -->
 
 <!-- <!DOCTYPE html>
 <html lang="en">
