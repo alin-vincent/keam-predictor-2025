@@ -1,80 +1,285 @@
-<!-- <!-- 
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YN1P9RJBD7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-YN1P9RJBD7');
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KEAM & LBS Predictor 2025</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        .form-card { max-width: 600px; margin: 50px auto; padding: 30px; border-radius: 15px; }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        /* --- THEME COLOR VARIABLES --- */
+        
+
+        /* 2. SOFT GREY MODE (Eye Comfort) */
+        [data-theme="grey"] {
+            --bg-base: #F1F5F9;
+            --bg-surface: #E2E8F0;
+            --bg-panel: #F8FAFC;
+            --text-main: #1E293B;
+            --text-muted: #475569;
+            --accent-1: #334155; 
+            --accent-2: #475569; 
+            --border: rgba(0, 0, 0, 0.1);
+            --btn-text: #ffffff;
+            --shadow: rgba(0, 0, 0, 0.04);
+        }
+
+        /* 3. PREMIUM CHARCOAL (Easy-on-eyes Dark) */
+/* 1. DENIM LIGHT MODE (Crisp Background & Blue Focus) */
+[data-theme="light"] {
+    /* Backgrounds: Pulled from the crisp, off-white studio background */
+    --bg-base: #F5F5F7;    
+    --bg-surface: #FFFFFF; 
+    --bg-panel: #EAEFF5;   /* A very faint, icy blue wash for panels */
+    
+    /* Typography: Pulled from the dark grey jeans for softer contrast than pure black */
+    --text-main: #2D2F33;  
+    --text-muted: #748CAA; /* Faded, distressed blue from the shirt's highlights */
+    
+    /* Accents */
+    --accent-1: #49648C;   /* The main mid-tone washed denim blue */
+    --accent-2: #D4A373;   /* The warm tan/peach from the skin to add a complementary pop */
+    
+    /* UI Elements */
+    --border: rgba(73, 100, 140, 0.15); /* Soft blue-tinted border */
+    --btn-text: #FFFFFF;
+    --shadow: 0 4px 6px -1px rgba(45, 47, 51, 0.08);
+} 
+
+/* 2. DENIM CHARCOAL MODE (Dark Jeans & Deep Shadows) */
+[data-theme="charcoal"] {
+    /* Backgrounds: Pulled from the dark jeans and deep shadows of the shirt */
+    --bg-base: #0f0000;     /* Deep, almost-black charcoal from the jeans' shadows */
+    --bg-surface: #0f0000;  /* The mid-tone grey of the jeans */
+    --bg-panel: #000105;    /* The deepest navy blue from the folds of the shirt */
+    
+    /* Typography: Using the background color of the photo for crisp text */
+    --text-main: #F5F5F7;   
+    --text-muted: #8E9EBA;  /* Soft, light denim blue for secondary text */
+    
+    /* Accents */
+    --accent-1: #5E7EAA;    /* A slightly brighter washed blue so it stands out on dark backgrounds */
+    --accent-2: #D4A373;    /* The same warm tan/skin tone (looks incredibly premium against dark blue/grey) */
+    
+    /* UI Elements */
+    --border: rgba(255, 255, 255, 0.08);
+    --btn-text: #FFFFFF; 
+    --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5); 
+}
+        /* --- GLOBAL STYLES --- */
+        html, body {
+            min-height: 100vh;
+            background-color: var(--bg-base);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-main);
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+        .theme-switcher {
+            position: fixed;
+            top: 25px; right: 25px;
+            z-index: 1000;
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            padding: 10px 20px;
+            border-radius: 100px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 13px;
+            color: var(--text-main);
+            box-shadow: 0 4px 15px var(--shadow);
+            display: flex; gap: 8px; align-items: center;
+            transition: transform 0.2s ease;
+        }
+        .theme-switcher:hover { transform: scale(1.05); }
+
+        .page-wrap {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            min-height: 100vh;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Left Panel */
+        .hero-panel { padding: 60px 80px; display: flex; flex-direction: column; justify-content: center; }
+        
+        .hero-title { 
+            font-size: clamp(2.5rem, 5vw, 4rem); 
+            font-weight: 800; 
+            line-height: 1.1; 
+            margin-bottom: 24px; 
+            letter-spacing: -0.04em; 
+        }
+
+        /* "Discover your college" - Dynamic Color */
+        .hero-title em { 
+            font-style: normal; 
+            background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc { color: var(--text-muted); font-size: 1.15rem; max-width: 520px; margin-bottom: 48px; line-height: 1.6; }
+        
+        .hero-stats { display: flex; gap: 40px; }
+        .stat-num { font-size: 2.2rem; font-weight: 800; color: var(--text-main); }
+        .stat-label { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.1em; }
+
+        /* Right Panel */
+        .form-panel { background: var(--bg-surface); display: flex; align-items: center; justify-content: center; padding: 40px; border-left: 1px solid var(--border); }
+        .form-inner { 
+            background: var(--bg-panel); 
+            width: 100%; 
+            max-width: 460px; 
+            padding: 50px; 
+            border-radius: 32px; 
+            border: 1px solid var(--border); 
+            box-shadow: 0 25px 50px -12px var(--shadow); 
+        }
+        
+        .field-group { margin-bottom: 24px; }
+        label { display: block; font-size: 12px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; margin-bottom: 10px; letter-spacing: 0.05em; }
+        
+        input, select {
+            width: 100%; padding: 15px; border-radius: 12px; border: 1px solid var(--border); 
+            background: var(--bg-base); color: var(--text-main); font-family: inherit; font-size: 15px; 
+            transition: all 0.2s ease; outline: none;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--accent-1);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%; padding: 18px; border: none; border-radius: 100px; 
+            background: var(--accent-1); color: var(--btn-text); 
+            font-weight: 800; font-size: 16px; cursor: pointer; margin-top: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2);
+        }
+
+        .submit-btn:hover { 
+            transform: translateY(-2px); 
+            filter: brightness(1.1);
+        }
+
+        @media (max-width: 900px) {
+            .page-wrap { grid-template-columns: 1fr; }
+            .hero-panel { padding: 80px 30px 40px; text-align: center; align-items: center; }
+            .hero-stats { justify-content: center; }
+            .form-panel { border-left: none; border-top: 1px solid var(--border); }
+        }
     </style>
 </head>
-<body class="bg-light">
+<body>
 
-<div class="container">
-    <div class="card shadow form-card">
-        <h2 class="text-center mb-4">College Predictor 2025</h2>
-        
-        <form action="/predict" method="POST">
-            
-            <div class="mb-3">
-                <label class="form-label fw-bold">Select Entrance Type</label>
-                <select name="exam_type" id="examType" class="form-select" onchange="toggleFields()" required>
-                    <option value="KEAM">KEAM (Engineering)</option>
-                    <option value="LBS_MCA">LBS (MCA)</option>
-                </select>
+    <div class="page-wrap">
+        <div class="hero-panel">
+            <h1 class="hero-title"><br><em>Discover your college.</em></h1>
+            <p class="hero-desc">Enter your rank to instantly see admission probabilities based on official phase allotment data. Reliable, fast, and secure.</p>
+            <div class="hero-stats">
+                <div><div class="stat-num">160+</div><div class="stat-label">Colleges</div></div>
+                <div><div class="stat-num">40+</div><div class="stat-label">Branches</div></div>
             </div>
+        </div>
 
-            <div class="mb-3">
-                <label class="form-label fw-bold">Your Rank</label>
-                <input type="number" name="rank" class="form-control" placeholder="Enter your rank" required>
+        <div class="form-panel">
+            <div class="form-inner">
+                <form action="/predict" method="POST">
+                    <div class="field-group">
+                        <label>Entrance Type</label>
+                        <select name="exam_type" id="examType" onchange="toggleFields()" required>
+                            <option value="KEAM">KEAM (Engineering)</option>
+                            <option value="LBS_MCA">LBS (MCA)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="field-group">
+                        <label>Your Rank</label>
+                        <input type="number" name="rank" id="rank" placeholder="e.g. 4500" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Category</label>
+                        <select name="category" id="category">
+                            {% for cat in categories %}
+                            <option value="{{ cat }}">{{ cat }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="field-group" id="branchDiv">
+                        <label>Preferred Branch</label>
+                        <select name="branch" id="branchSelect">
+                            <option value="" disabled selected>Select a branch...</option>
+                            {% for branch in branches %}
+                            <option value="{{ branch }}">{{ branch }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Predict My Colleges</button>
+                </form>
             </div>
-
-            <div class="mb-3">
-                <label class="form-label fw-bold">Category</label>
-                <select name="category" class="form-select">
-                    {% for cat in categories %}
-                    <option value="{{ cat }}">{{ cat }}</option>
-                    {% endfor %}
-                </select>
-            </div>
-
-            <div class="mb-3" id="branchDiv">
-                <label class="form-label fw-bold">Preferred Branch</label>
-                <select name="branch" id="branchSelect" class="form-select">
-                    {% for branch in branches %}
-                    <option value="{{ branch }}">{{ branch }}</option>
-                    {% endfor %}
-                </select>
-            </div>
-
-            <button type="submit" class="btn btn-primary w-100 py-2">Predict My Colleges</button>
-        </form>
+        </div>
     </div>
-</div>
 
-<script>
-    function toggleFields() {
-        var examType = document.getElementById("examType").value;
-        var branchDiv = document.getElementById("branchDiv");
-        var branchSelect = document.getElementById("branchSelect");
-
-        if (examType === "LBS_MCA") {
-            branchDiv.style.display = "none";
-            branchSelect.removeAttribute("required");
-        } else {
-            branchDiv.style.display = "block";
-            branchSelect.setAttribute("required", "true");
+    <script>
+        // Restores the Branch visibility logic
+        function toggleFields() {
+            var examType = document.getElementById("examType").value;
+            var branchDiv = document.getElementById("branchDiv");
+            var branchSelect = document.getElementById("branchSelect");
+            
+            if (examType === "LBS_MCA") {
+                branchDiv.style.display = "none";
+                branchSelect.removeAttribute("required");
+            } else {
+                branchDiv.style.display = "block";
+                branchSelect.setAttribute("required", "true");
+            }
         }
-    }
-    window.onload = toggleFields;
-</script>
 
+        // Theme Switcher Logic
+        function rotateTheme() {
+            const html = document.documentElement;
+            const current = html.getAttribute('data-theme');
+            let next, label;
+
+            if (current === 'light') { 
+                next = 'grey'; 
+                label = 'Grey Mode'; 
+            } else if (current === 'grey') { 
+                next = 'charcoal'; 
+                label = 'Dark Mode'; 
+            } else { 
+                next = 'light'; 
+                label = 'Light Mode'; 
+            }
+
+            html.setAttribute('data-theme', next);
+            document.getElementById('theme-label').innerText = label;
+        }
+
+        // Initialize branch fields on load
+        window.onload = toggleFields;
+    </script>
 </body>
-</html> -->
-
+</html>
+<!-- 
 
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
@@ -352,4 +557,4 @@
         window.onload = toggleFields;
     </script>
 </body>
-</html>
+</html> -->
