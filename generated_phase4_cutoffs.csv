@@ -1,0 +1,91 @@
+College Name,Course Name,BH,BX,CC,DK,DV,EW,EZ,FL-EW,FW,HR,KN,KU,LA,MG,MU,OE,PD,PI,PT,RP,SC,SC #,SD,SM,ST,VK,XS
+"CDI- College of Dairy Science & Technology, Kolahalamedu, Idukki",DS- Dairy Technology,63255,0,0,0,65740,64680,63508,0,0,0,0,0,40975,0,46741,0,0,0,0,0,58758,0,0,38385,0,42743,0
+"CDP- College of Dairy Science and Technology, Pookode",DS- Dairy Technology,50316,0,0,0,0,0,37611,0,0,0,0,0,48891,0,43975,0,0,0,0,0,63220,0,0,30683,0,0,0
+"CDT- Verghese Kurien Institue of Dairy & Food Technology, Mannuthy, Thrissur",DS- Dairy Technology,21828,60804,0,0,0,57863,26063,0,0,0,0,0,48057,0,36410,0,0,0,60309,0,58669,0,0,21368,57607,0,0
+"CDT- Verghese Kurien Institue of Dairy & Food Technology, Mannuthy, Thrissur",FT- Food Technology,38327,0,0,0,0,27238,25174,0,0,0,0,0,31800,0,26074,0,0,0,0,0,42747,0,0,21447,0,27206,0
+"CDV- College of Dairy Science and Technology, Thiruvananthapuram",DS- Dairy Technology,42627,0,0,0,0,61053,48168,0,0,0,0,0,0,0,39798,0,0,0,0,0,45718,0,0,36878,53979,0,0
+"COU- KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam",FT- Food Technology,45125,0,0,0,52737,61628,61886,0,0,0,0,0,47464,0,58966,0,0,0,0,0,66144,0,0,36330,0,49056,0
+"IDK- Government Engineering College, Idukki",CS- Computer Science & Engineering,21799,24234,0,0,64828,44456,24974,0,11219,0,46374,38999,56760,0,13743,0,0,0,0,0,67414,0,0,6793,50438,28106,0
+"IDK- Government Engineering College, Idukki",EC- Electronics & Communication,22470,59228,0,0,0,56505,31621,0,14451,0,0,0,61817,0,23065,0,0,0,0,0,56478,0,0,20336,56746,33889,0
+"IDK- Government Engineering College, Idukki",EE- Electrical & Electronics,52471,0,0,0,48626,53699,48198,0,21971,0,0,0,56297,0,43614,0,0,0,0,0,63802,0,0,33420,0,64485,0
+"IDK- Government Engineering College, Idukki",IT- Information Technology,61639,0,0,0,35571,54661,43888,0,15789,0,55516,0,54703,0,44079,0,0,0,0,0,66774,0,0,26559,0,64012,51990
+"IDK- Government Engineering College, Idukki",ME- Mechanical Engineering,62393,64756,0,0,0,60850,52174,0,22370,0,0,0,48282,0,40320,0,0,0,0,0,65308,0,0,37026,0,61032,0
+"IDK- Government Engineering College, Idukki",RA- Robotics and Artificial Intelligence,45195,0,0,0,0,61878,39180,0,0,0,0,0,36573,0,44883,0,0,0,0,0,56721,0,0,34724,0,39237,0
+"KCT- Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",AG- B.Tech. (Agrl. Engg.),33512,0,0,0,0,59552,34789,0,0,0,0,0,47936,0,39221,0,42925,0,34950,0,51191,0,0,25673,61142,53635,50862
+"KCT- Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",FT- Food Technology,64135,0,0,0,0,50791,51546,0,0,0,0,50598,0,0,59856,0,0,0,0,0,65731,0,0,41016,0,0,0
+"KKE- Government Engineering College, Kozhikkode",AE- Applied Electronics & Instrumentation,26305,50040,0,0,63837,44531,20345,0,13425,0,0,0,61615,0,19252,0,0,0,0,0,62776,0,0,15605,0,18681,30340
+"KKE- Government Engineering College, Kozhikkode",CE- Civil Engineering,22373,47127,0,0,32701,48583,28401,0,12736,0,0,0,39284,0,22288,0,0,0,0,0,54753,0,0,16518,62040,26362,0
+"KKE- Government Engineering College, Kozhikkode",CG- Computer Science and Design,13936,0,0,0,38737,22733,17592,0,5336,0,0,0,36312,0,14358,0,40661,0,0,0,53322,0,0,11756,0,16581,0
+"KKE- Government Engineering College, Kozhikkode",CH- Chemical Engineering,18808,24173,0,0,29621,38991,20413,0,12066,0,0,0,28290,0,22802,50525,0,0,0,0,65273,0,0,13163,65515,22428,21467
+"KKE- Government Engineering College, Kozhikkode",EC- Electronics & Communication,14660,16652,0,0,36307,18809,12463,0,6031,0,22152,0,20125,0,12396,0,0,0,0,0,51450,0,0,7957,66839,15314,0
+"KKE- Government Engineering College, Kozhikkode",ME- Mechanical Engineering,23535,53691,0,0,40741,35816,20859,0,15060,0,33150,0,48965,0,23385,0,0,0,0,0,61384,0,0,15672,0,16067,0
+"KNR- Government College of Engineering, Kannur",CE- Civil Engineering,26437,49434,0,0,0,43098,19163,0,11045,0,0,57532,46014,0,24465,0,0,0,0,0,47357,0,0,16493,48823,22929,0
+"KNR- Government College of Engineering, Kannur",CS- Computer Science & Engineering,5635,0,47166,0,11109,8276,6695,0,2467,0,19912,0,16699,0,6409,0,62430,21960,0,0,37753,0,0,4846,51051,11252,0
+"KNR- Government College of Engineering, Kannur",EC- Electronics & Communication,10326,46490,62181,0,18699,14811,9351,0,4853,0,17724,58817,35364,0,10060,0,0,0,0,0,48835,0,0,6443,0,12807,0
+"KNR- Government College of Engineering, Kannur",EE- Electrical & Electronics,13422,45775,0,0,58872,28336,15524,0,7730,0,47064,0,17076,0,16090,64150,0,0,0,0,67239,0,18926,9357,0,17789,0
+"KNR- Government College of Engineering, Kannur",ME- Mechanical Engineering,19936,0,0,0,43939,28666,23097,0,14817,0,0,0,43344,0,21791,0,0,0,0,0,67311,0,38801,14807,36616,16693,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",CE- Civil Engineering,26656,44682,0,0,52699,38095,21533,0,14071,0,31511,0,29661,0,24928,0,0,0,0,0,50869,0,0,18150,64736,20291,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",CS- Computer Science & Engineering,6406,19295,42518,0,12516,13316,7068,0,3809,0,26829,20188,8831,0,5724,0,34920,0,0,0,34829,0,0,4898,67088,8025,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",EC- Electronics & Communication,7644,0,35429,0,9218,9453,7754,0,4168,0,44428,12660,9414,0,6866,0,0,0,0,0,50194,0,7319,5352,0,10304,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",EE- Electrical & Electronics,11810,12944,0,0,36399,12471,12890,0,6143,0,0,48126,27154,0,13556,0,0,0,19473,0,66664,0,0,9877,61226,12214,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",ME- Mechanical Engineering,19055,36570,0,0,47956,22092,18664,0,10062,0,28529,0,26971,0,16005,0,0,0,0,0,49708,0,18708,14582,0,18332,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",RA- Robotics and Artificial Intelligence,18588,0,0,0,21628,18539,12304,0,5024,0,64063,0,10017,0,10087,0,0,0,0,0,26431,0,0,8931,63876,14667,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",AH- Artificial Intelligence and Machine Learning,9226,0,0,0,16570,0,15465,0,5928,0,0,18649,21568,0,12123,0,0,0,0,0,39905,0,0,9185,0,9677,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",CE- Civil Engineering,44553,17151,0,0,54858,0,25954,0,12635,0,0,43775,40925,0,23838,0,0,0,0,0,64605,0,0,16902,64219,27030,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",CO- Computer Science & Engineering (Data Science),20340,16292,0,0,60289,0,14867,0,4700,0,26188,14132,20217,0,9968,0,19179,0,0,0,44115,0,0,5932,62398,13324,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",CS- Computer Science & Engineering,5429,5485,54846,0,7067,0,4018,0,2141,0,23121,0,8083,0,4823,0,21668,0,0,0,24430,0,0,3476,63785,4001,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",EC- Electronics & Communication,7747,12042,65638,0,19446,0,7178,0,3566,0,18065,12168,8179,0,7039,0,47986,27991,0,0,49755,0,0,4837,60199,8706,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",EE- Electrical & Electronics,10929,16190,0,0,19961,0,14317,0,6417,0,25298,42910,30371,0,12539,24971,30784,0,0,0,63417,0,63661,9584,29421,18483,9749
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",ME- Mechanical Engineering,23394,37569,21060,0,34763,0,21247,0,10053,0,26878,42433,27054,0,16298,0,0,0,0,0,66360,0,46383,12917,0,13576,18052
+"NSS- N S S College of Engineering, Palakkad",CE- Civil Engineering,37823,31524,0,0,51396,55794,29774,0,13632,0,32466,0,46897,0,22981,0,0,0,0,0,62915,51667,0,17897,60625,30333,0
+"NSS- N S S College of Engineering, Palakkad",CS- Computer Science & Engineering,7202,27376,0,0,17319,14265,6727,0,2855,0,29454,24331,29275,0,7033,0,66108,0,0,0,36669,0,0,4896,67143,6657,6542
+"NSS- N S S College of Engineering, Palakkad",EC- Electronics & Communication,7107,19655,0,0,23021,11067,8282,0,5219,0,44086,53623,23073,0,8268,0,40619,11114,0,0,41050,0,0,6805,67141,7682,0
+"NSS- N S S College of Engineering, Palakkad",EE- Electrical & Electronics,13285,0,0,0,30215,22682,15826,0,8782,0,35695,56814,32181,0,15635,0,0,36580,0,0,62913,0,0,10007,27530,10743,0
+"NSS- N S S College of Engineering, Palakkad",IC- Instrumentation & Control Engg.,18865,0,0,0,60650,33644,23304,0,12111,0,39845,0,57400,0,19172,65096,0,0,0,0,66990,0,0,17489,0,20034,0
+"NSS- N S S College of Engineering, Palakkad",ME- Mechanical Engineering,19771,38331,0,0,53821,27409,23632,0,9981,0,32505,0,32457,0,22609,0,0,0,0,0,65676,0,31266,15315,0,17176,16205
+"PKD- Government Engineering College, Palakkad",CE- Civil Engineering,39514,66302,0,0,0,66078,27695,0,17130,0,44564,0,63291,0,25369,0,0,0,0,0,57795,0,0,21316,65266,31822,0
+"PKD- Government Engineering College, Palakkad",CS- Computer Science & Engineering,12545,0,0,0,19559,18445,11509,0,5348,0,16596,29620,33138,0,8068,0,56611,0,0,0,42593,0,13338,4231,48001,8212,0
+"PKD- Government Engineering College, Palakkad",EC- Electronics & Communication,10696,15362,41861,0,27572,22723,14752,0,7044,0,0,49782,32766,0,11259,0,0,0,52002,0,61305,0,0,7057,0,11902,0
+"PKD- Government Engineering College, Palakkad",EE- Electrical & Electronics,20042,43656,0,0,38210,25094,22689,0,12552,0,47035,0,50947,0,16857,47390,0,0,0,0,67297,0,0,11035,0,19080,0
+"PKD- Government Engineering College, Palakkad",IT- Information Technology,16496,52589,0,0,41519,28379,23594,0,9653,49494,45273,0,52883,0,17104,0,0,35268,0,0,45744,0,0,14102,0,17878,0
+"PKD- Government Engineering College, Palakkad",ME- Mechanical Engineering,33476,47284,0,0,60849,33028,28045,0,15220,0,0,0,30316,0,23873,0,0,0,0,0,62532,0,0,15445,0,28867,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",BB- Bio Technology and Biochemical Engineering,15532,0,0,0,37602,29072,20841,0,9603,0,0,0,17314,44798,21318,0,0,0,0,0,65239,0,0,14974,0,21681,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),13688,16991,0,0,0,12575,14392,0,6604,0,0,33210,9105,16153,9949,0,0,0,0,0,35898,0,0,8583,0,9865,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,9610,0,0,0,11532,12771,8439,0,5661,0,20624,56137,19848,13981,9511,0,36790,0,0,0,44558,0,0,6597,0,13923,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",EC- Electronics & Communication,11827,13346,0,0,22700,14137,13222,0,9988,0,31705,0,17624,15429,14597,0,0,0,0,0,41417,0,0,10251,0,14823,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",MA- Mechanical (Automobile),38989,41675,0,0,0,64142,45605,0,31277,0,0,0,54992,54635,39220,0,0,0,0,0,57496,0,0,37174,0,42592,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,21203,19316,0,0,42846,41613,28053,0,14185,0,32983,0,28372,34571,25473,0,0,0,0,0,62129,0,0,19134,0,22422,0
+"TCR- Government Engineering College, Thrissur",CB- Cyber Physical Systems,11998,18346,0,0,20033,20067,13894,0,5069,0,35892,51821,25816,0,10827,0,54712,0,0,0,60339,0,0,9382,0,12972,0
+"TCR- Government Engineering College, Thrissur",CE- Civil Engineering,23531,19122,0,0,44162,28992,16572,0,7552,0,30767,45725,26118,0,14170,0,0,0,0,0,32946,0,47343,11987,64574,14223,13301
+"TCR- Government Engineering College, Thrissur",CH- Chemical Engineering,18022,0,43786,0,29322,21928,13572,0,5545,0,27239,29230,21086,0,11092,0,0,0,0,0,59724,0,0,8728,54854,11732,0
+"TCR- Government Engineering College, Thrissur",CS- Computer Science & Engineering,1791,4781,6368,0,11617,3055,2302,0,979,0,9582,14895,6874,0,2042,0,31490,0,0,0,16514,0,0,1605,65466,2561,0
+"TCR- Government Engineering College, Thrissur",EC- Electronics & Communication,3372,6204,0,0,3941,3774,3245,0,1428,0,3178,3280,6917,0,3114,0,32329,0,28873,0,17294,0,0,2265,60927,4833,0
+"TCR- Government Engineering College, Thrissur",EE- Electrical & Electronics,5808,17189,0,0,29509,10645,5688,0,3167,0,9165,31674,9904,0,5383,0,61326,0,0,0,29844,0,0,4351,66054,7343,0
+"TCR- Government Engineering College, Thrissur",ME- Mechanical Engineering,13553,16853,0,0,38130,14304,9216,0,4695,0,21503,49915,17070,0,8227,0,27833,9767,0,0,34654,32290,0,6473,63921,8111,0
+"TCR- Government Engineering College, Thrissur",PE- Production Engineering,17963,0,0,0,23881,28028,21559,0,11975,0,49484,0,42762,0,19828,0,0,0,0,0,66366,0,0,16416,0,20846,0
+"TKM- T K M College of Engineering, Kollam",CE- Civil Engineering,30963,21651,0,0,47700,0,17682,0,8320,0,0,58070,18822,0,14506,0,0,0,0,0,48715,0,40916,12441,63399,17960,0
+"TKM- T K M College of Engineering, Kollam",CH- Chemical Engineering,14608,0,0,0,37246,0,17101,0,7138,0,0,0,24361,0,12553,0,0,0,0,22324,66936,0,0,10790,0,11101,0
+"TKM- T K M College of Engineering, Kollam",CS- Computer Science & Engineering,5154,4327,11289,0,6492,0,3602,0,1742,0,4754,19760,4337,0,3220,0,65832,0,0,6097,27299,24515,0,2690,0,4518,0
+"TKM- T K M College of Engineering, Kollam",CT- Computer Science & Engineering (Artificial Intelligence),3995,0,0,0,15047,0,6544,0,1793,0,0,0,4734,0,4272,0,56102,0,0,0,23048,0,0,3930,0,6065,0
+"TKM- T K M College of Engineering, Kollam",EC- Electronics & Communication,5328,5306,0,53230,14868,0,4050,0,2677,0,3632,26915,9947,0,4206,0,0,0,5068,0,31546,0,0,3479,0,7883,0
+"TKM- T K M College of Engineering, Kollam",EE- Electrical & Electronics,8418,14295,0,0,28054,0,9699,0,4653,0,21763,61025,16859,0,8876,0,0,0,0,7317,48031,0,7237,6667,61974,8824,0
+"TKM- T K M College of Engineering, Kollam",EL- Electrical and Computer Engineering,9114,0,0,0,20747,0,17864,9747,3783,0,23411,63315,8783,0,9047,0,0,7821,0,0,61747,0,0,5205,0,9756,0
+"TKM- T K M College of Engineering, Kollam",ME- Mechanical Engineering,14081,45820,24253,0,43730,0,18778,0,7373,0,25400,61910,24836,0,13673,0,0,0,0,0,58677,0,0,10803,64343,20191,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",CE- Civil Engineering,29393,18336,0,0,41816,42842,20474,0,11575,0,0,56198,25686,0,24657,0,0,0,0,0,55785,43699,0,17124,0,25062,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",EC- Electronics & Communication,6607,8809,44153,0,14334,7662,5968,0,3617,0,30998,0,18459,0,5964,0,0,0,0,0,34486,0,0,4481,0,5116,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",EE- Electrical & Electronics,11875,0,0,0,30187,18907,12239,0,6829,0,0,53470,24117,0,15558,0,0,0,0,0,55859,0,0,9790,0,19261,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",IT- Information Technology,20664,0,0,0,32850,18905,18378,0,7172,0,0,0,26956,0,13678,0,37516,44786,0,0,59277,0,20883,11809,0,16990,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",ME- Mechanical Engineering,28000,15664,0,0,38890,17807,16617,0,9328,0,47985,46030,20625,0,17770,0,0,0,0,0,55207,0,0,13234,0,13535,0
+"TVE- College of Engineering, Thiruvananthapuram",AE- Applied Electronics & Instrumentation,4664,7721,0,0,12340,8619,3750,0,1618,0,2637,30093,4616,0,3738,0,0,0,0,0,41772,0,0,2427,0,4139,0
+"TVE- College of Engineering, Thiruvananthapuram",CE- Civil Engineering,9885,8021,19095,0,28231,12192,11040,0,4411,0,14388,12328,10245,0,8811,0,66281,15607,0,14373,35949,26134,14753,6711,66768,12309,8048
+"TVE- College of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,1527,1927,44739,0,3882,2454,1329,0,369,0,1288,6325,2278,0,947,0,17291,0,0,0,15188,1216,0,670,19997,1309,0
+"TVE- College of Engineering, Thiruvananthapuram",EC- Electronics & Communication,1610,2090,0,0,4965,2411,1228,0,496,0,1662,3247,2381,0,1465,0,60786,0,0,0,16147,0,0,906,47926,1048,0
+"TVE- College of Engineering, Thiruvananthapuram",EE- Electrical & Electronics,3012,2295,0,0,7876,5530,3649,0,1617,0,14788,39287,3601,0,3271,0,46782,0,3078,0,29766,0,2689,2294,51578,5618,3415
+"TVE- College of Engineering, Thiruvananthapuram",EL- Electrical and Computer Engineering,2668,6167,0,0,5202,5291,3102,0,1355,0,8090,10172,7606,0,3378,0,0,0,0,0,50182,0,0,2168,0,2485,0
+"TVE- College of Engineering, Thiruvananthapuram",IE- Industrial Engineering,12658,41092,52621,0,18397,15334,12122,0,5687,0,24905,0,12602,0,10206,0,0,0,0,0,58656,0,0,8577,0,19530,0
+"TVE- College of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,6878,8585,0,0,8224,7577,4887,0,2020,0,11489,11418,8736,0,5529,0,0,0,0,4451,23190,0,0,3337,65544,9075,0
+"WYD- Government Engineering College, Wayanad",CS- Computer Science & Engineering,21302,34338,0,0,49236,44430,17715,0,9727,56979,0,0,28086,0,12639,0,0,12932,0,0,49520,0,0,10186,56708,27963,0
+"WYD- Government Engineering College, Wayanad",CV- Civil and Environmental Engineering,36422,0,0,0,0,35318,50858,0,19413,0,57588,0,0,0,36191,0,0,0,0,0,0,57448,0,34645,0,0,0
+"WYD- Government Engineering College, Wayanad",EC- Electronics & Communication,27508,36775,0,0,61051,63609,30461,0,12453,0,60570,0,62487,0,20455,0,0,0,0,0,64383,0,0,15966,0,35807,0
+"WYD- Government Engineering College, Wayanad",EE- Electrical & Electronics,61044,0,0,0,0,63052,35377,0,17090,0,0,0,0,0,27850,0,0,0,0,0,63297,0,0,25017,0,52736,0
+"WYD- Government Engineering College, Wayanad",ME- Mechanical Engineering,59379,44535,0,0,67326,67353,37426,0,24289,0,0,0,55114,0,35285,0,0,0,0,0,67046,0,0,28481,0,52206,0

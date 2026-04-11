@@ -1,0 +1,779 @@
+College,Course,BH,BX,CB,CC,DK,DV,EW,EZ,FW,HR,KN,KU,LA,MG,MM,MU,OE,PD,PI,PT,RP,SC,SD,SM,ST,VK,XS,YA,YB,YC,YG,YH,YJ,YN,YO,YP,YQ,YU,YZ
+"AAE- Al-Azhar College of Engineering and Technology, Idukki",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60974,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAE- Al-Azhar College of Engineering and Technology, Idukki",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,29518,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62536,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAE- Al-Azhar College of Engineering and Technology, Idukki",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62507,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAE- Al-Azhar College of Engineering and Technology, Idukki",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57477,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAE- Al-Azhar College of Engineering and Technology, Idukki",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53548,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64934,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,36031,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64160,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62158,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37785,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53672,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AAP- Al-Ameen Engineering College, Palakkad",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64800,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ADR- College of Engineering, Adoor",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,60168,53638,14848,0,0,0,0,35202,0,61692,0,0,0,0,0,62715,0,50716,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ADR- College of Engineering, Adoor",CS- Computer Science & Engineering,36058,30790,0,0,0,43485,50721,29559,15064,0,0,0,32153,66190,0,30113,0,0,0,0,0,61206,0,26947,0,33862,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ADR- College of Engineering, Adoor",EC- Electronics & Communication,0,0,0,0,0,0,52315,40582,18464,0,59800,0,38099,62356,0,37713,0,0,0,0,0,67485,0,35044,0,63925,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ADR- College of Engineering, Adoor",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,46193,0,0,0,0,0,0,0,0,0,65355,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ADR- College of Engineering, Adoor",ME- Mechanical Engineering,0,0,0,0,0,64481,57849,63157,27514,0,0,0,59894,61713,0,56605,0,0,0,0,0,66740,0,55725,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AEC- College of Engineering of Aranmula, Pathanamthitta",CE- Civil Engineering,0,0,55431,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67008,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AEC- College of Engineering of Aranmula, Pathanamthitta",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,33192,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66803,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AIK- Albertian Institute of Science and Technology, Kochi",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52252,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AIK- Albertian Institute of Science and Technology, Kochi",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,48687,30768,0,0,0,42381,0,0,53704,0,0,0,0,0,55657,0,38776,0,0,0,65171,0,0,0,0,0,0,0,0,0,0,0
+"AIK- Albertian Institute of Science and Technology, Kochi",CS- Computer Science & Engineering,40937,66378,0,0,0,48295,0,51076,25912,0,0,0,53296,0,0,41353,0,0,0,0,0,61461,0,36241,0,38481,0,59353,0,0,0,0,0,0,0,0,0,0,0
+"AIK- Albertian Institute of Science and Technology, Kochi",EC- Electronics & Communication,0,0,0,0,0,0,0,0,28388,0,0,0,0,0,0,61960,0,0,0,0,0,64893,0,61706,0,0,0,61141,0,0,0,0,0,0,0,0,0,0,0
+"AIK- Albertian Institute of Science and Technology, Kochi",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,37439,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64762,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AIK- Albertian Institute of Science and Technology, Kochi",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,48462,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65637,0,0,0,67371,0,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,42904,13970,0,0,0,0,0,0,53191,0,0,0,0,0,0,0,41260,0,0,0,0,54295,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",CE- Civil Engineering,0,0,0,0,0,0,0,0,41750,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60793,0,0,0,0,41844,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",CH- Chemical Engineering,0,0,0,0,0,0,0,0,18985,0,0,0,0,0,0,0,0,0,0,0,0,66572,0,63267,0,0,0,0,36139,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",CS- Computer Science & Engineering,27778,35047,0,0,0,31620,0,37922,13932,0,0,0,39251,0,0,35870,0,0,0,0,0,63211,0,21059,0,29456,0,0,30599,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,48208,0,0,0,0,0,0,0,38620,0,0,0,0,0,51994,0,29723,0,0,0,0,39113,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,33132,0,0,0,0,0,0,63328,0,0,0,0,0,0,0,53336,0,0,0,0,63598,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",EC- Electronics & Communication,43134,50651,0,0,0,0,0,46685,15924,0,0,0,0,0,0,52142,0,0,0,0,0,64148,0,39977,0,0,0,0,52860,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,25436,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66460,0,0,0,0,49956,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",FT- Food Technology,0,0,0,0,0,0,0,0,32116,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65785,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",MA- Mechanical (Automobile),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62418,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,27274,0,0,0,0,0,0,0,0,0,0,0,0,67440,0,57263,0,0,0,0,53854,0,0,0,0,0,0,0,0,0,0
+"AJC- Amal Jyothi College of Engineering, Kottayam",MG- Metallurgical and Materials Engineering,0,0,0,0,0,0,0,0,21980,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52981,0,0,0,0,41817,0,0,0,0,0,0,0,0,0,0
+"AME- Rajadhani Institute of Science and Technology, Palakkad",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30698,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AME- Rajadhani Institute of Science and Technology, Palakkad",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AME- Rajadhani Institute of Science and Technology, Palakkad",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67061,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67276,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,48714,30956,17307,0,0,0,32785,0,0,34155,0,0,0,0,0,0,0,28661,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,26685,0,0,0,0,57605,44588,32365,14801,0,31730,33298,35109,0,0,29435,0,0,0,0,0,67445,0,22810,0,42027,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,27943,42047,26113,16559,0,25733,24952,30939,0,0,30428,0,0,0,0,0,59319,0,23497,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",EB- Electronics & Biomedical Engg,0,0,0,0,0,0,0,0,21145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64347,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",EC- Electronics & Communication,49275,52401,0,0,0,66841,63383,55579,18369,0,0,58486,0,0,0,52798,0,0,0,0,0,62555,0,35830,0,38725,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,26228,0,0,0,62162,0,0,0,0,0,0,0,0,0,0,60996,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,57624,62992,37351,0,0,0,62461,0,0,64880,0,0,0,0,0,66062,0,48195,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ASI- Adi Shankara Institute of Engineering and Technology, Ernakulam",RB- Robotics and Automation Engineering,0,0,0,0,0,0,0,63441,28542,0,0,0,60295,0,0,0,0,0,0,0,0,0,0,58037,0,59052,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ATP- Ahalia School of Engineering and Technology, Palakkad",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66418,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ATP- Ahalia School of Engineering and Technology, Palakkad",CE- Civil Engineering,0,0,0,0,0,0,0,0,61657,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65443,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ATP- Ahalia School of Engineering and Technology, Palakkad",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,32382,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65879,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ATP- Ahalia School of Engineering and Technology, Palakkad",EC- Electronics & Communication,0,0,0,0,0,0,0,0,34416,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64478,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ATP- Ahalia School of Engineering and Technology, Palakkad",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67314,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ATP- Ahalia School of Engineering and Technology, Palakkad",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,55400,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64696,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AWH- AWH Engineering College, Kozhikkode",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67406,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AWH- AWH Engineering College, Kozhikkode",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65665,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AWH- AWH Engineering College, Kozhikkode",CS- Computer Science & Engineering,55130,0,0,0,0,0,0,53433,24655,0,0,0,0,0,0,48435,0,0,0,0,0,57597,0,45211,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"AWH- AWH Engineering College, Kozhikkode",EC- Electronics & Communication,0,0,0,0,0,0,0,62575,31774,0,0,0,0,0,0,59976,0,0,0,0,0,0,0,55524,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,46746,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66549,0,0,0,0,0,64824,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,37862,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66341,0,0,0,0,0,59440,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,65352,22033,0,0,0,0,0,0,60051,0,0,0,0,0,0,0,58208,0,0,0,0,0,48084,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,32542,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67209,0,0,0,0,0,61712,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,42432,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65861,0,0,0,0,0,64883,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,46820,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61919,0,0,0,0,0,61495,0,0,0,0,0,0,0,0,0
+"BJK- Bishop Jerome Institute, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,55023,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63779,0,0,0,0,0,64525,0,0,0,0,0,0,0,0,0
+"BMC- Baselios Mathews II College of Engineering, Kollam",AI- Artificial Intelligence,0,0,0,0,0,0,0,0,44854,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67378,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"BMC- Baselios Mathews II College of Engineering, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,39018,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65471,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"BMC- Baselios Mathews II College of Engineering, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,43835,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64959,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"BMC- Baselios Mathews II College of Engineering, Kollam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23746,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"BMC- Baselios Mathews II College of Engineering, Kollam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,57092,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"BMC- Baselios Mathews II College of Engineering, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,33912,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CCE- Christ College of Engineering, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,34368,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62626,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CCE- Christ College of Engineering, Thrissur",CO- Computer Science & Engineering (Data Science),40286,0,0,0,0,0,0,33640,16932,0,0,0,0,0,0,34849,0,0,0,0,0,0,0,26565,0,0,0,0,0,0,0,0,0,0,0,0,0,34065,0
+"CCE- Christ College of Engineering, Thrissur",CS- Computer Science & Engineering,27632,52689,0,0,0,25690,0,27882,12939,0,60579,43965,64192,0,0,27606,0,0,0,0,0,64144,0,21844,0,22607,0,0,0,0,0,0,0,0,0,0,0,32288,0
+"CCE- Christ College of Engineering, Thrissur",CU- Computer Science and Business Systems,0,0,0,0,0,58953,0,49165,0,0,0,0,0,0,0,65310,61730,0,0,0,0,0,0,41900,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CCE- Christ College of Engineering, Thrissur",EC- Electronics & Communication,28882,0,0,0,0,0,0,23708,14960,0,0,0,24565,0,0,33162,0,0,0,0,0,67297,0,20196,0,42689,0,0,0,0,0,0,0,0,0,0,0,33974,0
+"CCE- Christ College of Engineering, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,23698,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63511,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CCE- Christ College of Engineering, Thrissur",ME- Mechanical Engineering,60581,0,0,0,0,60035,0,51037,24902,0,0,0,0,0,0,43223,64281,0,0,0,0,62700,0,41416,0,0,0,0,0,0,0,0,0,0,0,0,0,41120,0
+"CCV- MGM TECHNOLOGICAL CAMPUS,Valanchery",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,63459,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67454,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CCV- MGM TECHNOLOGICAL CAMPUS,Valanchery",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,54391,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65909,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CCV- MGM TECHNOLOGICAL CAMPUS,Valanchery",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40333,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CDI- College of Dairy Science & Technology, Kolahalamedu, Idukki",DS- Dairy Technology,63255,0,0,0,0,65740,64680,53053,0,0,0,0,40975,0,0,47501,0,0,0,0,0,58758,0,38385,0,42743,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CDP- College of Dairy Science and Technology, Pookode",DS- Dairy Technology,30683,0,0,0,0,0,0,37611,0,0,0,0,48891,0,0,43975,0,0,0,0,0,63220,0,29575,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CDT- Verghese Kurien Institue of Dairy & Food Technology, Mannuthy, Thrissur",DS- Dairy Technology,21828,60804,0,0,0,0,57863,26063,0,0,0,0,48057,0,0,36410,0,0,0,60309,0,58669,0,21368,57607,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CDT- Verghese Kurien Institue of Dairy & Food Technology, Mannuthy, Thrissur",FT- Food Technology,38327,0,0,0,0,0,27238,25174,0,0,0,0,31800,0,0,26074,0,0,0,0,0,42747,0,20251,0,27206,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CDV- College of Dairy Science and Technology, Thiruvananthapuram",DS- Dairy Technology,42627,0,0,0,0,0,61053,41080,0,0,0,0,0,0,0,39798,0,0,0,0,0,44768,0,33708,53979,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEA- College of Engineering, Attingal",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),33638,35362,0,0,0,46895,51364,56259,15485,0,65192,0,0,59210,0,36120,44859,0,0,0,0,67028,0,30669,0,39896,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEA- College of Engineering, Attingal",CS- Computer Science & Engineering,54027,0,0,0,0,50746,64056,63610,16785,0,61864,57020,55982,64840,0,57586,0,0,0,0,0,64029,0,47053,0,66599,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEA- College of Engineering, Attingal",EC- Electronics & Communication,60646,0,0,0,0,0,0,61487,20321,0,0,0,0,56817,0,63245,0,0,0,0,0,66328,0,56570,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEA- College of Engineering, Attingal",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66275,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEC- College of Engineering, Cherthala",AD- Artificial Intelligence and Data Science,0,0,0,0,0,40880,44884,43388,23387,0,0,0,40065,64035,0,50873,0,0,0,0,0,53039,0,38791,0,42633,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEC- College of Engineering, Cherthala",CS- Computer Science & Engineering,22007,51236,0,0,0,34448,41037,25556,15055,0,0,37313,32977,42221,0,24403,51058,0,0,0,0,64545,0,20664,0,29659,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEC- College of Engineering, Cherthala",EC- Electronics & Communication,61579,0,0,0,0,48717,56797,42212,22201,0,0,0,0,62988,0,44438,66394,0,0,0,0,65791,0,38992,0,43498,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEC- College of Engineering, Cherthala",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,31646,0,0,0,0,45464,0,0,0,0,0,0,0,0,0,65475,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEK- College of Engineering,Kottarakkara, Kollam",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,29824,0,0,0,0,59512,0,0,0,0,0,0,0,0,0,67163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEK- College of Engineering,Kottarakkara, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,31996,0,0,0,0,58373,0,0,0,0,0,0,0,0,0,66814,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEM- College of Engineering Muttathara, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67256,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEM- College of Engineering Muttathara, Thiruvananthapuram",CS- Computer Science & Engineering,66921,59259,61832,0,0,0,0,66276,23862,0,0,0,62951,0,0,66367,60499,0,0,0,0,67006,0,57057,0,63929,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEM- College of Engineering Muttathara, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,25893,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64667,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEM- College of Engineering Muttathara, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59627,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEM- College of Engineering Muttathara, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66638,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEN- College of Engineering and Technology, Payyanur",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,49935,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62508,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEN- College of Engineering and Technology, Payyanur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66257,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEN- College of Engineering and Technology, Payyanur",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,45142,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62174,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEN- College of Engineering and Technology, Payyanur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65127,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CEN- College of Engineering and Technology, Payyanur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62273,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CHN- College of Engineering,Chengannoor",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),19645,0,0,0,0,50683,17536,16483,10589,0,0,0,56844,25744,0,16032,44758,0,0,0,0,42410,0,13595,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CHN- College of Engineering,Chengannoor",CS- Computer Science & Engineering,14660,19295,0,0,0,36728,17666,14785,7837,0,48159,20661,29275,20392,0,14337,0,0,0,0,0,63874,0,11509,0,19530,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CHN- College of Engineering,Chengannoor",EC- Electronics & Communication,16023,16028,0,0,0,39689,32587,18538,12226,0,0,40243,21673,26173,0,19096,60289,0,0,0,0,57127,0,15432,0,23980,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CHN- College of Engineering,Chengannoor",EE- Electrical & Electronics,41392,0,0,0,0,0,38114,26214,16624,0,0,0,39559,46997,0,26632,0,0,0,0,0,57973,0,23230,0,30376,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CIM- Mentor Academy for Design Entrepreneurship Innovation and Technology , Ettapilly, Ernakulam",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60965,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CIM- Mentor Academy for Design Entrepreneurship Innovation and Technology , Ettapilly, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63070,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CIM- Mentor Academy for Design Entrepreneurship Innovation and Technology , Ettapilly, Ernakulam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52340,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CIM- Mentor Academy for Design Entrepreneurship Innovation and Technology , Ettapilly, Ernakulam",ID- Computer Science and Engineering (Artificial Intelligence and Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62295,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CKC- Christ Knowledge City, Ernakulam",SB- Naval Arch. & Ship Building Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66938,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CMA- Carmel College of Engineering and Technology,Alappuzha",CE- Civil Engineering,0,0,0,0,0,0,0,0,48173,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64586,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CMA- Carmel College of Engineering and Technology,Alappuzha",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,26145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64291,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CMA- Carmel College of Engineering and Technology,Alappuzha",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,32738,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57252,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"CMA- Carmel College of Engineering and Technology,Alappuzha",ME- Mechanical Engineering,62758,0,0,0,0,0,0,57845,36081,0,0,0,65016,0,0,64606,66999,0,0,0,0,0,0,55406,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"COU- KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam",FT- Food Technology,49748,0,0,0,0,52737,61628,43267,0,0,0,0,47464,0,0,52942,0,0,0,0,0,64912,0,32964,0,40325,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64442,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67104,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,38704,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66547,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,50021,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65556,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",EC- Electronics & Communication,0,0,0,0,0,0,0,0,34532,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65678,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67183,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",EL- Electrical and Computer Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61074,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"DMC- M. Dasan Institute of Technology, Kozhikode",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64961,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ECE- ICCS College of Engineering and Management, Thrissur",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65915,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ECE- ICCS College of Engineering and Management, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41193,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ECE- ICCS College of Engineering and Management, Thrissur",FT- Food Technology,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45632,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ECE- ICCS College of Engineering and Management, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52376,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,31954,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67133,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66640,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,38019,0,0,0,0,0,0,66424,0,0,0,0,0,0,0,65729,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",CU- Computer Science and Business Systems,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64727,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65733,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66386,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"EKC- Eranad Knowledge City Technical Campus, Malappuram",FS- Safety & Fire Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64813,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,33710,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65207,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",CG- Computer Science and Design,16701,0,0,0,0,19889,33599,15479,14224,0,0,0,18344,0,0,17613,61160,0,0,0,0,62129,0,14967,0,23354,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",CS- Computer Science & Engineering,12823,38637,0,0,0,16715,18916,14529,8070,0,22814,44097,19445,0,0,13408,0,0,0,0,0,57600,0,10581,0,20315,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",EC- Electronics & Communication,15569,29772,0,0,0,18641,36189,16088,10036,0,41131,65750,38944,0,0,17720,0,0,0,0,0,65344,0,12049,0,14007,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",EE- Electrical & Electronics,29179,0,0,0,0,0,37998,25868,12481,0,0,0,42740,0,0,28914,0,0,0,0,0,63180,0,22426,0,37131,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",EI- Electronics & Instrumentation,38949,0,0,0,0,0,0,38780,24467,0,0,0,46962,0,0,41850,0,0,0,0,0,61743,0,35629,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"FIT- Federal Institute of Science and Technology, Ernakulam",ME- Mechanical Engineering,44053,0,0,0,0,52467,43820,39937,23316,0,0,58748,39460,0,0,38125,0,0,0,0,0,63271,0,31435,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"GIK- Gregorian Institute of Technology,Kanjirampara,Kottayam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,52044,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60990,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"GIK- Gregorian Institute of Technology,Kanjirampara,Kottayam",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64500,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"GIK- Gregorian Institute of Technology,Kanjirampara,Kottayam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62540,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64891,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,31845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66526,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",CV- Civil and Environmental Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48332,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61593,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59868,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58834,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"HGW- Holy Grace Academy of Engineering, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64227,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,42219,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",AJ- B.Tech Agricultural Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61906,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,48587,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55454,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,33241,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64622,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,33793,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65979,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,40732,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63956,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,33537,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,23400,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65047,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",FT- Food Technology,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65658,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"ICE- Ilahia College of Engineering and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,38660,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66951,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IDK- Government Engineering College, Idukki",CS- Computer Science & Engineering,21799,46318,0,0,0,64828,33473,17732,10608,0,46374,38999,46514,0,0,13604,0,0,0,0,0,59648,0,9407,50438,23113,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IDK- Government Engineering College, Idukki",EC- Electronics & Communication,22470,59228,0,0,0,0,49865,24796,12867,0,44086,0,61817,0,0,18829,0,0,0,0,0,66366,0,16078,56746,33889,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IDK- Government Engineering College, Idukki",EE- Electrical & Electronics,45056,0,0,0,0,48626,53699,33522,18190,0,0,0,56297,0,0,26109,0,0,0,0,0,63802,0,24842,0,52736,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IDK- Government Engineering College, Idukki",IT- Information Technology,61639,0,0,0,0,35571,54661,30034,15752,0,55516,0,54703,0,0,34171,0,0,43805,0,0,66774,0,21095,0,47653,51990,0,0,0,0,0,0,0,0,0,0,0,0
+"IDK- Government Engineering College, Idukki",ME- Mechanical Engineering,62393,34468,0,0,0,53746,60850,36381,21412,0,0,0,48282,0,0,34184,64756,0,0,0,0,60806,0,33107,0,53268,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,59839,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66198,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,49098,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66004,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,64682,0,61851,31892,0,0,0,0,0,0,0,0,0,0,0,0,61112,0,55584,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,41907,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66361,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,51413,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66272,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38838,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IES- I E S College of Engineering, Thrissur",RA- Robotics and Artificial Intelligence,0,0,0,0,0,0,0,0,26607,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66887,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IGW- Indira Gandhi Institute of Engineering and Technology, Ernakulam",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,49051,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61888,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IGW- Indira Gandhi Institute of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,53832,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65956,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IGW- Indira Gandhi Institute of Engineering and Technology, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54646,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"IGW- Indira Gandhi Institute of Engineering and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61764,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JBT- Jai Bharath College of Management and Engineering Technology, Ernakulam",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,26011,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56597,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JBT- Jai Bharath College of Management and Engineering Technology, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,63051,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66672,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JBT- Jai Bharath College of Management and Engineering Technology, Ernakulam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60114,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",AJ- B.Tech Agricultural Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63414,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",AO- Aeronautical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58683,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",CK- Civil Engineering with Computer Application,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38777,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66193,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",CS- Computer Science & Engineering,51582,0,0,0,0,0,51361,54767,24126,0,0,0,0,0,0,56049,0,0,0,0,0,67080,0,46211,0,64171,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63450,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",EC- Electronics & Communication,0,0,0,0,0,0,0,0,21779,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64119,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JCE- Jawaharlal College of Engineering and Technology, Palakkad",MN- Mechanical Engineering (Industry Integrated),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58412,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JEC- Jyothi Engineering College, Thrissur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,20588,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65945,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65868
+"JEC- Jyothi Engineering College, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,46744,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66675,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JEC- Jyothi Engineering College, Thrissur",CS- Computer Science & Engineering,33213,0,0,0,0,42902,0,32594,14611,0,61896,0,41283,0,0,37383,0,0,0,0,0,66708,0,25952,0,28824,0,0,0,0,0,0,0,0,0,0,0,0,32568
+"JEC- Jyothi Engineering College, Thrissur",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,27097,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66102,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42404
+"JEC- Jyothi Engineering College, Thrissur",EC- Electronics & Communication,32822,0,0,0,0,0,0,33753,14085,0,0,0,0,0,0,55773,0,0,0,0,0,62562,0,25900,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59723
+"JEC- Jyothi Engineering College, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,36541,0,0,0,0,0,0,65857,0,0,0,0,0,0,0,60034,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JEC- Jyothi Engineering College, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,38016,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67362,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49106
+"JEC- Jyothi Engineering College, Thrissur",MR- Mechatronics Engineering,0,0,0,0,0,0,0,0,18600,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62151,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53339
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",BR- Biomedical & Robotic Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62711,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67130,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,60680,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61372,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,42259,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67107,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47480,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57898,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"JIT- John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56583,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KCT- Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",AG- B.Tech. (Agrl. Engg.),26953,0,0,0,0,25244,59552,31550,0,0,0,0,47936,0,0,39221,0,42925,0,34950,0,51191,0,24751,61142,53635,50862,0,0,0,0,0,0,0,0,0,0,0,0
+"KCT- Kelappaji College of Agricultural Engineering and Food Technology, Tavanur",FT- Food Technology,58269,0,0,0,0,0,50791,60069,0,0,0,50598,0,0,0,46667,0,0,0,0,0,65731,0,35654,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KGR- College of Engineering Kidangoor, KOTTAYAM",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66140,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KGR- College of Engineering Kidangoor, KOTTAYAM",CS- Computer Science & Engineering,32643,30512,57222,0,0,58901,49941,34822,15831,0,0,41195,0,55670,0,39744,36326,0,0,0,0,59202,0,29210,0,34020,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KGR- College of Engineering Kidangoor, KOTTAYAM",EC- Electronics & Communication,0,0,61169,0,0,0,0,0,28725,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62880,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KGR- College of Engineering Kidangoor, KOTTAYAM",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,31430,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66153,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KGR- College of Engineering Kidangoor, KOTTAYAM",EL- Electrical and Computer Engineering,0,0,0,0,0,0,0,0,25331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65554,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KIT- Kottayam Institute of Technology and Science, Kottayam",AU- Automobile Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65373,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KIT- Kottayam Institute of Technology and Science, Kottayam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,65958,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64514,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KIT- Kottayam Institute of Technology and Science, Kottayam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67277,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KKE- Government Engineering College, Kozhikkode",AE- Applied Electronics & Instrumentation,26305,50040,0,0,0,63837,44531,20654,13425,0,0,0,61615,0,0,19002,0,0,0,0,0,62776,0,15332,0,18681,30340,0,0,0,0,0,0,0,0,0,0,0,0
+"KKE- Government Engineering College, Kozhikkode",CE- Civil Engineering,22373,47127,0,0,0,32701,48583,22745,12736,0,0,0,39284,0,0,22288,0,0,0,0,0,54753,0,16518,62040,26362,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KKE- Government Engineering College, Kozhikkode",CG- Computer Science and Design,13936,31422,0,0,0,38737,23344,13140,4959,0,0,0,36312,0,0,11776,0,40661,0,0,0,55785,0,10026,0,16581,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KKE- Government Engineering College, Kozhikkode",CH- Chemical Engineering,18808,24173,0,0,0,29621,38734,18030,11434,0,0,0,28290,0,0,18264,0,0,0,0,0,65273,0,12066,65515,22428,14712,0,0,0,0,0,0,0,0,0,0,0,0
+"KKE- Government Engineering College, Kozhikkode",EC- Electronics & Communication,11435,16652,0,0,0,36307,18231,11804,6031,0,22152,22805,20125,0,0,11104,0,0,0,0,0,51450,0,6837,66839,10304,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KKE- Government Engineering College, Kozhikkode",ME- Mechanical Engineering,19448,53691,0,0,0,40741,30927,19874,14716,0,33150,0,44603,0,0,22040,0,0,0,0,0,63686,0,15060,0,16067,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",AU- Automobile Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62840,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64433,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",CS- Computer Science & Engineering,40963,0,0,0,0,0,0,59956,18636,0,0,0,0,0,0,41476,0,0,0,0,0,0,0,37331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",EC- Electronics & Communication,67147,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67111,0,0,0,0,0,0,0,66413,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65364,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",IT- Information Technology,0,0,0,0,0,0,0,0,44597,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58370,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMC- KMCT College of Engineering, Kozhikode",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66791,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,24695,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63268,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",CE- Civil Engineering,0,0,0,0,0,0,0,0,60692,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64897,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,31483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67398,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",EC- Electronics & Communication,0,0,0,0,0,0,0,0,39846,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66350,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,56586,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63606,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",FS- Safety & Fire Engineering,0,0,0,0,0,0,0,0,47317,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67255,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,41782,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67212,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KME- K M E A Engineering College, Cochin",RB- Robotics and Automation Engineering,0,0,0,0,0,0,0,0,56279,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMI- KMCT Institute of Technology and Management,Kuttipuram,Malappuram",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,49392,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66069,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMI- KMCT Institute of Technology and Management,Kuttipuram,Malappuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,38276,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMI- KMCT Institute of Technology and Management,Kuttipuram,Malappuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMT- KMCT Institute of Emerging Technology and Management, Mukkam, Kozhikode",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,39831,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65307,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMT- KMCT Institute of Emerging Technology and Management, Mukkam, Kozhikode",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,39885,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66848,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMT- KMCT Institute of Emerging Technology and Management, Mukkam, Kozhikode",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,33365,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66819,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMT- KMCT Institute of Emerging Technology and Management, Mukkam, Kozhikode",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64198,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMV- KMCT College of Technology & Management, Vadakara",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66398,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMV- KMCT College of Technology & Management, Vadakara",CU- Computer Science and Business Systems,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61252,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMV- KMCT College of Technology & Management, Vadakara",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61795,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMW- KMCT College of Engineering for Women, Kozhikode",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56097,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMW- KMCT College of Engineering for Women, Kozhikode",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66734,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMW- KMCT College of Engineering for Women, Kozhikode",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,36103,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65709,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMY- KMCT Institute of Engineering & Management, Angadipuram, Malappuram",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57090,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMY- KMCT Institute of Engineering & Management, Angadipuram, Malappuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61294,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMY- KMCT Institute of Engineering & Management, Angadipuram, Malappuram",CU- Computer Science and Business Systems,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,51001,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMZ- KMCT College of Engineering & Management, Kasargod",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66676,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KMZ- KMCT College of Engineering & Management, Kasargod",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59447,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNP- College of Engineering, Karunagappally, Kollam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,33108,0,0,0,0,66312,0,0,0,0,0,0,0,0,0,65975,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNP- College of Engineering, Karunagappally, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,66316,50563,66570,17436,0,0,0,50279,60596,0,52675,0,0,0,0,0,62827,0,48035,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNP- College of Engineering, Karunagappally, Kollam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67489,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNP- College of Engineering, Karunagappally, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67409,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNR- Government College of Engineering, Kannur",CE- Civil Engineering,18144,49434,0,0,0,0,42807,17946,11045,0,0,57532,46014,0,0,18270,0,0,0,0,0,47357,0,14921,48823,22929,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNR- Government College of Engineering, Kannur",CS- Computer Science & Engineering,5635,0,0,47166,0,11109,8276,6634,2467,0,19912,0,16699,0,0,6243,0,62430,22055,0,0,32484,0,4742,51051,11252,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNR- Government College of Engineering, Kannur",EC- Electronics & Communication,9649,50166,0,62181,0,18699,14652,9351,4853,0,17724,58817,28105,0,0,9413,0,0,0,0,0,48835,0,6487,0,12807,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNR- Government College of Engineering, Kannur",EE- Electrical & Electronics,14069,45775,0,0,0,58872,28336,15524,7730,0,47064,0,17076,0,0,14199,64150,0,0,0,0,67239,18926,9357,0,17789,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KNR- Government College of Engineering, Kannur",ME- Mechanical Engineering,19936,0,0,0,0,43939,28513,21489,14817,0,0,0,43344,0,0,20471,0,0,0,0,0,67311,38801,13987,36616,16693,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",CE- Civil Engineering,0,0,0,0,0,0,0,0,36997,0,0,0,0,55622,0,0,0,0,0,0,0,0,0,64414,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",CS- Computer Science & Engineering,24119,46490,0,0,0,39253,45186,30080,12313,0,0,0,56065,46521,0,26393,0,0,0,0,0,66050,0,22020,61559,48896,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",CU- Computer Science and Business Systems,58263,0,0,0,0,0,58638,62750,0,0,0,0,0,67195,0,56047,0,0,0,0,0,0,0,54203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",EC- Electronics & Communication,28000,0,0,0,0,0,41699,32835,14084,0,0,0,0,63324,0,27488,47325,0,0,0,0,55019,0,26514,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,28059,0,0,0,0,40523,0,0,0,0,0,0,0,0,0,66879,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",ID- Computer Science and Engineering (Artificial Intelligence and Data Science),30073,0,0,0,0,35422,66129,32693,0,0,0,0,0,55345,0,30243,65428,0,0,0,0,0,0,28202,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",IT- Information Technology,49870,0,0,0,0,0,48434,63065,28044,0,0,0,0,66420,0,50020,0,0,0,0,0,0,0,46513,0,61032,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KSD- LBS College of Engineering, Kasaragod",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,25809,0,0,0,0,51690,0,0,0,0,0,0,0,0,0,66287,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",CE- Civil Engineering,19335,28193,0,0,0,52699,28602,21250,14071,0,31511,0,29661,0,0,20805,0,0,0,0,0,50261,0,17268,64736,20291,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",CS- Computer Science & Engineering,6664,18364,0,42518,0,12516,8027,5696,3126,0,26829,20188,8831,0,0,5390,0,34920,0,0,0,27993,0,4547,67088,8025,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",EC- Electronics & Communication,6751,0,0,35429,0,9218,9024,5968,3834,0,44428,12660,9414,0,0,6069,0,0,0,0,0,49817,7319,5112,0,5182,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",EE- Electrical & Electronics,11810,12944,0,0,0,36399,14049,11993,6143,0,0,48126,21453,0,0,11681,0,0,0,19473,0,66664,0,9471,61226,12214,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",ME- Mechanical Engineering,19055,36570,0,0,0,38130,22092,15758,10062,0,28529,0,26971,0,0,15295,0,0,0,0,0,49708,18708,13426,67385,18332,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KTE- Government Rajiv Gandhi Institute of Technology, Kottayam",RA- Robotics and Artificial Intelligence,8931,0,0,0,0,21628,15435,12304,4779,0,64063,0,10017,0,0,10827,0,0,0,0,0,26431,0,8676,63876,12596,0,0,0,0,0,0,0,0,0,0,0,0,0
+"KVE- KVM College of Engineering and Information Technology, Alappuzha",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55969,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LBT- LBS Institute of Technology for Women, Thiruvananthapuram",CE- Civil Engineering,29737,0,0,0,0,0,58681,39116,22959,0,0,0,46237,47583,0,42483,0,0,0,0,0,57891,0,29076,58391,33899,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LBT- LBS Institute of Technology for Women, Thiruvananthapuram",CS- Computer Science & Engineering,17188,17093,0,0,0,40955,26633,20337,8590,0,22275,17064,28341,26872,0,16784,42039,0,0,0,0,66575,0,13934,0,20157,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LBT- LBS Institute of Technology for Women, Thiruvananthapuram",EC- Electronics & Communication,19146,0,0,0,0,0,28079,17594,11304,0,0,0,17229,25754,0,16454,52785,0,0,0,0,52500,0,13969,0,23022,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LBT- LBS Institute of Technology for Women, Thiruvananthapuram",ES- Electronics and Computer Engineering,28334,0,0,0,0,0,41128,33361,20172,0,0,0,36764,41683,0,28616,0,0,0,0,0,0,0,25914,0,40094,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LBT- LBS Institute of Technology for Women, Thiruvananthapuram",IT- Information Technology,32984,0,0,0,0,0,36566,41580,16893,0,0,0,36509,56040,0,35763,0,0,0,0,0,0,0,28095,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LMC- Lourdes Matha College of Science and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66650,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LMC- Lourdes Matha College of Science and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,34487,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67436,0,0,0,0,0,0,51497,0,0,0,0,0,0,0,0
+"LMC- Lourdes Matha College of Science and Technology, Thiruvananthapuram",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,36960,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59715,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LMC- Lourdes Matha College of Science and Technology, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66559,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LMC- Lourdes Matha College of Science and Technology, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45055,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"LMC- Lourdes Matha College of Science and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",AH- Artificial Intelligence and Machine Learning,9226,0,0,0,0,16570,0,10366,5318,0,0,18649,21568,0,0,9262,0,0,0,0,0,39905,0,7550,0,9677,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",CE- Civil Engineering,23531,17151,0,0,0,54858,0,25954,12635,0,0,43775,40925,0,0,20916,0,0,0,0,0,65844,0,16719,64219,22639,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",CO- Computer Science & Engineering (Data Science),13287,16292,0,0,0,21415,0,6727,4700,0,24971,14132,11441,0,0,7150,0,19179,0,0,0,44115,0,5732,62398,13324,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",CS- Computer Science & Engineering,3263,5485,0,54846,0,7067,0,3901,2141,0,23121,0,3362,0,0,3488,0,21668,0,0,0,24430,0,3182,63785,4001,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",EC- Electronics & Communication,5057,12042,0,65638,0,19446,0,5584,3402,0,18065,12168,8179,0,0,5297,0,47986,27991,0,0,50194,0,4465,60199,4588,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",EE- Electrical & Electronics,10929,16190,0,0,0,19961,0,10653,6417,0,25298,42910,26759,0,0,9846,0,30784,0,0,0,63417,63661,8926,29421,18483,9749,0,0,0,0,0,0,0,0,0,0,0,0
+"MAC- Mar Athanasius College of Engineering, Kothamangalam",ME- Mechanical Engineering,19189,37569,0,21060,0,34763,0,14578,9864,0,26878,42433,27054,0,0,13240,0,0,0,0,0,66360,46383,12442,0,13076,13789,0,0,0,0,0,0,0,0,0,0,0,0
+"MBC- Mar Baselios Christian College of Engineering and Technology,Idukki",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61228,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBC- Mar Baselios Christian College of Engineering and Technology,Idukki",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,52927,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67081,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBC- Mar Baselios Christian College of Engineering and Technology,Idukki",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,44569,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63933,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBC- Mar Baselios Christian College of Engineering and Technology,Idukki",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57388,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBC- Mar Baselios Christian College of Engineering and Technology,Idukki",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,41810,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBC- Mar Baselios Christian College of Engineering and Technology,Idukki",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59042,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56767,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67153,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,31015,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66228,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,30825,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65008,0,0,0,0,0,0,0,42733,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,27237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66347,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58322,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBI- Mar Baselios Institute of Technology and Science, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65321,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,30960,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67124,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,15860,18552,0,0,0,26378,0,16905,12707,0,0,44933,39565,0,0,21658,0,0,0,0,0,54138,0,14108,63950,16990,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",CT- Computer Science & Engineering (Artificial Intelligence),18229,0,0,0,0,37075,0,28259,15052,0,0,0,20212,0,0,18982,0,0,0,0,0,57491,0,16011,0,26179,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",EC- Electronics & Communication,19861,22915,0,0,0,37357,0,28122,14058,0,38923,0,21566,0,0,34461,0,0,0,0,0,67351,0,19604,0,20393,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",EE- Electrical & Electronics,35138,0,0,0,0,0,0,40602,21805,0,0,0,51284,0,0,66039,0,0,0,0,0,62010,0,33998,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",EL- Electrical and Computer Engineering,39859,0,0,0,0,0,0,53076,27777,0,0,0,57021,0,0,65465,0,0,0,0,0,0,0,38916,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MBT- Mar Baselios College of Engineering and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,56621,28344,0,0,0,65530,0,0,0,0,0,0,0,0,66567,0,54903,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCC- Musaliar College Of Engineering, Thiruvananthapuram",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64923,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCC- Musaliar College Of Engineering, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50272,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCC- Musaliar College Of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,52786,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67017,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCC- Musaliar College Of Engineering, Thiruvananthapuram",FT- Food Technology,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67306,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",AH- Artificial Intelligence and Machine Learning,0,67030,0,0,0,0,0,56037,32006,0,0,0,57117,0,0,51891,0,0,0,0,0,0,0,47525,0,0,0,0,0,0,0,0,63922,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58728,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",CS- Computer Science & Engineering,58733,41453,0,0,0,0,0,49313,22466,0,0,0,37558,0,0,46310,0,0,0,0,41046,66958,0,34298,0,48986,0,0,0,0,0,0,56126,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",EC- Electronics & Communication,63108,0,0,0,0,0,0,45940,19435,0,0,0,38386,0,0,56079,0,0,0,0,0,0,0,37261,0,65374,0,0,0,0,0,0,63167,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,0,38330,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67207,0,0,0,0,0,0,0,0,64570,0,0,0,0,0,0
+"MCE- Marian Engineering College, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,39649,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65517,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCK- Musaliar College of Engineering and Technology, Pathanamthitta",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63833,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCK- Musaliar College of Engineering and Technology, Pathanamthitta",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,39242,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63509,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCK- Musaliar College of Engineering and Technology, Pathanamthitta",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,42721,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59434,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCK- Musaliar College of Engineering and Technology, Pathanamthitta",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56095,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCK- Musaliar College of Engineering and Technology, Pathanamthitta",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60118,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCK- Musaliar College of Engineering and Technology, Pathanamthitta",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,54956,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,45349,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",BB- Bio Technology and Biochemical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66789,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62432,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,37107,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66926,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60352,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59659,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65112,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MCT- Mohandas College of Engineering and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59506,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",CS- Computer Science & Engineering,2327,6855,0,0,0,4806,4422,3065,1929,0,10242,5314,3431,3466,0,2908,0,54935,0,0,0,20706,0,1673,47022,8240,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",CU- Computer Science and Business Systems,4432,0,0,0,0,9304,7273,6700,3134,0,0,0,4529,6315,0,4414,0,45512,0,0,0,59835,0,3945,0,4401,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",EB- Electronics & Biomedical Engg,12818,25934,0,0,0,0,16814,12041,9818,0,0,42419,18721,17815,0,11752,0,0,0,0,0,67069,0,10723,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",EC- Electronics & Communication,3060,12124,0,0,0,9741,6907,3710,2980,0,15941,3290,6917,4642,0,3759,0,0,0,0,0,25543,0,2613,59028,4858,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",EE- Electrical & Electronics,6832,0,0,0,0,13548,13645,7293,5257,0,0,0,12349,10757,0,6505,0,0,0,0,0,58852,0,6226,0,6322,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",EV- Electronics Engineering (VLSI Design & Technology),12102,0,0,0,0,0,10847,6816,6305,0,35017,0,6723,8990,0,8128,0,0,0,0,0,52015,0,5845,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MDL- Model Engineering College, Ernakulam",ME- Mechanical Engineering,17310,0,0,0,0,26637,23481,13520,11531,0,0,0,36600,17013,0,14597,0,0,0,0,0,54049,0,11725,0,24907,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,31934,0,0,0,0,0,64978,55678,0,0,0,0,0,66389,0,50160,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",CE- Civil Engineering,0,0,0,0,0,0,0,0,31828,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64297,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),54229,0,0,0,0,0,0,41112,19240,0,0,0,0,0,53671,42062,0,0,0,0,0,0,0,36695,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",CS- Computer Science & Engineering,43197,0,0,0,0,0,0,54570,18014,0,0,0,0,0,46946,35647,0,0,0,0,0,0,0,32497,0,35737,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38065,0,0,0,0,0,0,0,0,65445,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",EL- Electrical and Computer Engineering,0,0,0,0,0,0,0,0,41149,0,0,0,0,0,48712,0,0,0,0,0,0,0,0,65299,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",IT- Information Technology,0,0,0,0,0,0,0,0,32039,0,0,0,0,0,47626,0,0,0,0,0,0,0,0,61689,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEA- M E A Engineering College, Vengoor",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62537,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEC- Malabar College of Engineering and Technology, Thrissur",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66953,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEC- Malabar College of Engineering and Technology, Thrissur",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59131,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEC- Malabar College of Engineering and Technology, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,52317,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63591,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEC- Malabar College of Engineering and Technology, Thrissur",MR- Mechatronics Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64154,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEE- MES College of Engineering and Technology, Ernakulam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,29858,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65257,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEE- MES College of Engineering and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63216,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEE- MES College of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,29416,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58054,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEE- MES College of Engineering and Technology, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,36947,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63361,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEE- MES College of Engineering and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47668,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEK- MES Institute of Technology and Management, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,37955,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63543,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEK- MES Institute of Technology and Management, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,37160,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66560,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEK- MES Institute of Technology and Management, Kollam",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,35551,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65756,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEK- MES Institute of Technology and Management, Kollam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67055,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEK- MES Institute of Technology and Management, Kollam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66270,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MEK- MES Institute of Technology and Management, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63295,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MES- M E S College of Engineering, Kuttippuram",AD- Artificial Intelligence and Data Science,46639,0,0,0,0,0,0,59292,14589,0,0,0,55686,0,0,26251,0,0,0,0,0,67456,0,25268,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MES- M E S College of Engineering, Kuttippuram",CE- Civil Engineering,0,0,0,0,0,0,0,65011,29717,0,0,0,0,0,0,50219,0,0,0,0,0,64408,0,46403,0,56064,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MES- M E S College of Engineering, Kuttippuram",CS- Computer Science & Engineering,33168,0,0,0,0,40891,0,37141,13352,0,0,63700,0,0,0,21998,0,0,0,0,0,67356,0,20888,0,34533,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MES- M E S College of Engineering, Kuttippuram",CY- Computer Science and Engineering (Cyber Security),60578,0,0,0,0,0,0,42828,23457,0,0,0,0,0,0,36380,0,0,0,0,0,62999,0,35594,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MES- M E S College of Engineering, Kuttippuram",EC- Electronics & Communication,33557,0,0,0,0,0,0,36395,17717,0,0,0,0,0,0,30785,0,0,0,0,0,32528,0,28814,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MES- M E S College of Engineering, Kuttippuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,54009,29782,0,0,0,0,0,0,40776,0,0,0,0,0,0,0,38733,0,42815,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MET- Mets School of Engineering, Thrissur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67293,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MET- Mets School of Engineering, Thrissur",BT- Bio Technology,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65513,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MET- Mets School of Engineering, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,42752,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60048,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGC- M G College of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60089,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGE- MGM College of Engineering & Technology, Ernakulam",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67031,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGE- MGM College of Engineering & Technology, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60742,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGE- MGM College of Engineering & Technology, Ernakulam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53836,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGE- MGM College of Engineering & Technology, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53795,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGE- MGM College of Engineering & Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59082,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",CE- Civil Engineering,0,0,0,0,0,0,0,0,37169,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66177,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",CH- Chemical Engineering,0,0,0,0,0,0,0,0,19285,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54929,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",CS- Computer Science & Engineering,16054,23575,0,0,0,40844,0,22477,12599,0,49031,42355,16552,0,0,24752,0,0,0,0,0,60368,0,15158,0,21999,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",EC- Electronics & Communication,20984,0,0,0,0,27147,0,17519,15528,0,0,0,0,0,0,33035,0,0,0,0,0,0,0,16156,0,21508,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,24505,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65429,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",ES- Electronics and Computer Engineering,59027,0,0,0,0,0,0,0,33788,0,0,0,61478,0,0,49978,0,0,0,0,0,0,0,40285,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",EV- Electronics Engineering (VLSI Design & Technology),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64863,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",FT- Food Technology,0,0,0,0,0,0,0,0,43139,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57503,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",ME- Mechanical Engineering,60353,0,0,0,0,56819,0,59309,34349,0,0,0,0,0,0,52844,0,0,0,0,0,67417,0,51349,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MGP- Saintgits College of Engineering, Kottayam",RB- Robotics and Automation Engineering,0,0,0,0,0,0,0,0,37425,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62449,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,43253,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67260,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",AO- Aeronautical Engineering,0,0,0,0,0,0,0,0,29911,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65667,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66975,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,38858,0,0,0,0,0,21116,0,0,0,0,0,0,0,0,65331,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,47756,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65610,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66959,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MHP- ACE College Of Engineering, Thiruvananthapuram",MR- Mechatronics Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57456,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,38850,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67261,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",CE- Civil Engineering,0,0,0,0,0,0,0,0,51009,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",CH- Chemical Engineering,0,0,0,0,0,0,0,59289,23132,0,0,0,0,0,0,0,0,0,0,0,0,64068,0,54726,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",CS- Computer Science & Engineering,0,63896,0,0,0,0,0,63111,39914,0,0,0,67045,0,0,0,0,0,0,0,0,64384,0,62983,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",CU- Computer Science and Business Systems,0,0,0,0,0,0,0,0,61999,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67190,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,57071,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66662,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,50643,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53369,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,0,59584,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65576,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLM- Mangalam College of Engineering, Kottayam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,54080,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66521,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59753,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66563,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67264,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64702,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39931,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63847,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MLT- Malabar Institute of Technology, Kannur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61661,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MNR- College of Engineering, Munnar",CS- Computer Science & Engineering,36415,0,0,0,0,54708,34022,31333,17177,0,0,0,46571,67386,0,27537,0,0,0,0,0,67428,0,26533,53563,30359,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MNR- College of Engineering, Munnar",EC- Electronics & Communication,0,0,0,0,0,0,0,0,29658,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65888,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MNR- College of Engineering, Munnar",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,32778,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MNR- College of Engineering, Munnar",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63697,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUS- Muslim Association College of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,64503,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66844,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUS- Muslim Association College of Engineering, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,53919,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUS- Muslim Association College of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59604,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",AD- Artificial Intelligence and Data Science,14860,0,0,0,0,35743,34621,20035,10982,0,0,0,15794,0,0,20045,0,0,0,0,0,41319,0,13992,0,30664,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",CE- Civil Engineering,48895,0,0,0,0,58389,0,51122,28500,0,0,0,0,0,0,58038,0,0,0,0,0,0,0,45784,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",CS- Computer Science & Engineering,11191,36883,0,0,0,14039,20457,13800,7741,0,20825,18608,15748,0,0,13671,0,0,0,0,0,47413,0,9051,22899,12112,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",CT- Computer Science & Engineering (Artificial Intelligence),15128,0,0,0,0,0,30119,14138,9087,0,0,0,14208,0,0,14577,0,0,0,0,0,62516,0,10828,0,16105,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",CY- Computer Science and Engineering (Cyber Security),15139,0,0,0,0,0,24960,17245,12985,0,26983,41650,17723,0,0,16074,0,0,0,0,0,59528,0,14979,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",EC- Electronics & Communication,12684,0,0,0,0,26887,32255,16026,10042,0,0,0,13749,0,0,13882,0,0,0,0,0,64946,0,10886,0,16492,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",EE- Electrical & Electronics,26554,0,0,0,0,62587,32144,29762,14114,0,0,0,58151,0,0,24877,66952,0,0,0,0,62704,0,20365,0,32593,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MUT- Muthoot Institute of Technology and Science,Ernakulam",ME- Mechanical Engineering,33003,0,0,0,0,47799,27968,34207,17045,0,0,0,62484,0,0,42787,0,0,0,0,0,66544,0,26260,0,60852,0,0,0,0,0,0,0,0,0,0,0,0,0
+"MZC- Mount Zion College of Engineering, Pathanamthitta",AO- Aeronautical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39508,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NCE- Nehru College of Engineering and Research Centre, Thrissur",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,25769,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62879,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NCE- Nehru College of Engineering and Research Centre, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,32553,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64905,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NCE- Nehru College of Engineering and Research Centre, Thrissur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67273,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NCE- Nehru College of Engineering and Research Centre, Thrissur",EL- Electrical and Computer Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67182,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NCE- Nehru College of Engineering and Research Centre, Thrissur",MN- Mechanical Engineering (Industry Integrated),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65293,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NCE- Nehru College of Engineering and Research Centre, Thrissur",MR- Mechatronics Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64531,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NIE- Nirmala College of Engineering Technology and Management, Thirissur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,37443,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63430,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NIE- Nirmala College of Engineering Technology and Management, Thirissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65886,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NIE- Nirmala College of Engineering Technology and Management, Thirissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,37013,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65040,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NIE- Nirmala College of Engineering Technology and Management, Thirissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58558,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NIE- Nirmala College of Engineering Technology and Management, Thirissur",MR- Mechatronics Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67420,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NSS- N S S College of Engineering, Palakkad",CE- Civil Engineering,25236,31524,0,0,0,51396,39024,26684,13335,0,32466,0,46897,0,0,22657,0,0,0,0,0,57042,0,16780,60625,30333,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NSS- N S S College of Engineering, Palakkad",CS- Computer Science & Engineering,7202,27376,0,0,0,17319,9888,6313,2855,0,29454,24331,17551,0,0,6441,0,66108,0,0,0,31854,0,4823,67143,6657,6542,0,0,0,0,0,0,0,0,0,0,0,0
+"NSS- N S S College of Engineering, Palakkad",EC- Electronics & Communication,7107,19655,0,0,0,23021,10779,7517,4873,0,30767,53623,23073,0,0,7454,0,40619,11114,0,0,41050,0,6499,67141,7682,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NSS- N S S College of Engineering, Palakkad",EE- Electrical & Electronics,11541,0,0,0,0,30215,22682,13128,7657,0,35695,56814,32181,0,0,12558,0,0,36580,0,0,62913,0,9618,27530,10743,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NSS- N S S College of Engineering, Palakkad",IC- Instrumentation & Control Engg.,18865,0,0,0,0,60650,33644,19104,12111,0,39845,0,58411,0,0,19172,65096,0,0,0,0,56562,0,16849,0,20034,0,0,0,0,0,0,0,0,0,0,0,0,0
+"NSS- N S S College of Engineering, Palakkad",ME- Mechanical Engineering,19771,38331,0,0,0,47956,23397,18778,9942,0,32505,0,32457,0,0,18936,0,0,0,0,0,65676,31266,14915,0,17176,16205,0,0,0,0,0,0,0,0,0,0,0,0
+"PAA- P A Aziz College of Engineering and Technology, Thiruvananthapuram",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64491,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PAA- P A Aziz College of Engineering and Technology, Thiruvananthapuram",AJ- B.Tech Agricultural Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44980,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PEC- College of Engineering Pathanapuram, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67059,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PEC- College of Engineering Pathanapuram, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,26617,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66781,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PEC- College of Engineering Pathanapuram, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64358,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PJR- College of Engineering Poonjar, Kottayam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,19068,0,0,0,0,54289,0,0,0,0,0,0,0,0,0,65710,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PJR- College of Engineering Poonjar, Kottayam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PKD- Government Engineering College, Palakkad",CE- Civil Engineering,29670,48459,0,0,0,0,66078,27695,17130,0,44564,0,63291,0,0,23357,0,0,0,0,0,52161,0,19181,65266,31822,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PKD- Government Engineering College, Palakkad",CS- Computer Science & Engineering,8246,0,0,0,0,19559,10967,9283,5348,0,16596,29620,24147,0,0,7794,0,56611,0,0,0,34486,13338,4926,48001,8212,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PKD- Government Engineering College, Palakkad",EC- Electronics & Communication,10071,15362,0,41861,0,27572,14187,10180,7039,0,0,49782,25909,0,0,10646,0,0,0,52002,0,61305,0,6571,0,11902,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PKD- Government Engineering College, Palakkad",EE- Electrical & Electronics,17527,43656,0,0,0,38210,24981,19866,10615,0,47035,0,34907,0,0,15962,47390,0,0,0,0,67041,0,9906,0,14832,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PKD- Government Engineering College, Palakkad",IT- Information Technology,16496,52589,0,0,0,41519,24615,16704,9653,49494,45273,0,52883,0,0,14887,0,0,35268,0,0,45744,0,12961,0,13518,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PKD- Government Engineering College, Palakkad",ME- Mechanical Engineering,25728,47284,0,0,0,60849,28200,26295,15220,0,0,0,45098,0,0,22800,0,0,0,0,0,62532,0,15231,0,28867,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64538,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,40137,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66786,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,22488,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67003,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,37944,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61284,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66898,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",IB- Computer Science & Engineering (Internet of Things & Cyber Security including Block Chain,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65166,0,54950,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRC- Providence College of Engineering, Chengannur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,53298,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRN- College of Engineering Perumon, Kollam",AD- Artificial Intelligence and Data Science,39205,0,55546,0,0,60183,36929,31307,18330,0,0,0,41346,0,0,38128,0,0,0,0,0,63299,0,30349,64532,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRN- College of Engineering Perumon, Kollam",CS- Computer Science & Engineering,24629,27159,57835,0,0,23545,25433,23628,11996,0,0,42009,25389,33039,0,21794,0,0,0,0,0,67035,0,18686,63282,25706,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRN- College of Engineering Perumon, Kollam",EC- Electronics & Communication,33800,34103,57611,0,0,44602,59965,39685,18159,0,0,59960,51840,0,0,38911,60629,0,0,0,0,66227,0,30024,0,50591,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRN- College of Engineering Perumon, Kollam",EE- Electrical & Electronics,48641,0,0,0,0,48066,63059,52945,22014,0,0,0,47898,0,0,50484,0,0,0,0,0,65138,0,41827,0,51403,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRN- College of Engineering Perumon, Kollam",ES- Electronics and Computer Engineering,41688,0,0,0,0,0,54580,50215,26418,0,0,0,48419,0,0,59199,0,0,0,0,0,0,0,39676,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PRN- College of Engineering Perumon, Kollam",ME- Mechanical Engineering,57218,53969,54081,0,0,0,65278,62416,28724,0,0,0,46192,0,0,65931,0,0,0,0,0,67120,0,44631,0,50404,0,0,0,0,0,0,0,0,0,0,0,0,0
+PRP- College of Engineering and Management Punnnapra,CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66510,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PRP- College of Engineering and Management Punnnapra,CS- Computer Science & Engineering,0,0,61046,0,0,0,0,0,29869,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65760,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PRP- College of Engineering and Management Punnnapra,CU- Computer Science and Business Systems,0,0,0,0,0,0,0,0,44772,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66106,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PRP- College of Engineering and Management Punnnapra,EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64242,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PRP- College of Engineering and Management Punnnapra,EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59711,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PRP- College of Engineering and Management Punnnapra,ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67070,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PTA- College of Engineering, Kallooppara, Thiruvalla",CS- Computer Science & Engineering,63900,0,0,0,0,47953,50064,43416,21004,0,0,0,54030,67136,0,44971,0,0,0,0,0,67208,0,29938,0,32757,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PTA- College of Engineering, Kallooppara, Thiruvalla",CY- Computer Science and Engineering (Cyber Security),0,66220,0,0,0,0,58857,64438,30981,0,0,0,0,64211,0,0,57262,0,0,0,0,0,0,52171,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PTA- College of Engineering, Kallooppara, Thiruvalla",EC- Electronics & Communication,0,0,0,0,0,0,0,0,21856,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64439,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"PTA- College of Engineering, Kallooppara, Thiruvalla",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,54634,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63916,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RCE- Royal College of Engineering and Technology, Thrissur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,38877,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65497,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RCE- Royal College of Engineering and Technology, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48675,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RCE- Royal College of Engineering and Technology, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,36754,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66655,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RCE- Royal College of Engineering and Technology, Thrissur",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,51628,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64234,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RCE- Royal College of Engineering and Technology, Thrissur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62610,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RCE- Royal College of Engineering and Technology, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66614,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,28175,0,18124,6708,0,0,0,15387,0,0,13706,0,0,0,0,0,65440,0,9420,0,0,0,0,0,0,0,0,0,14874,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",AE- Applied Electronics & Instrumentation,33516,0,0,0,0,51244,0,53745,13813,0,0,0,29833,0,0,32758,0,0,0,0,0,64859,0,22139,0,0,0,0,0,0,0,0,0,31742,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,41322,24748,0,0,0,0,0,0,40468,0,0,0,0,0,62915,0,35001,0,0,0,0,0,0,0,0,0,46325,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,8457,33786,0,0,0,12238,0,10137,6674,0,14681,20403,8701,0,0,11269,0,0,0,0,0,49274,0,5741,0,12874,0,0,0,0,0,0,0,7370,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",CU- Computer Science and Business Systems,12370,40472,0,0,0,0,0,14795,10294,0,0,36762,12588,0,0,14228,0,0,0,0,0,58971,0,10580,0,0,0,0,0,0,0,0,0,14134,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",EC- Electronics & Communication,12949,29127,0,0,0,10912,0,14382,8853,0,20311,18975,13198,0,0,13951,0,0,0,0,0,64658,0,10199,0,15468,18205,0,0,0,0,0,0,13774,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",EE- Electrical & Electronics,16404,0,0,0,0,32331,0,18537,13675,0,0,0,0,0,0,21832,33382,0,0,0,0,37676,0,16070,0,0,0,0,0,0,0,0,0,26466,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",IT- Information Technology,28763,0,0,0,0,0,0,19991,10694,0,0,0,21259,0,0,19340,0,0,0,0,0,66330,0,15451,0,0,0,0,0,0,0,0,0,17885,0,0,0,0,0
+"RET- Rajagiri School of Engineering and Technology, Ernakulam",ME- Mechanical Engineering,25858,0,0,0,0,0,0,35972,21710,0,51993,0,49878,0,0,34474,0,0,0,0,0,60976,0,23666,0,30268,0,0,0,0,0,0,0,40078,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",AO- Aeronautical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66224,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67327,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,47928,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52858,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,64710,63783,26831,0,0,0,54665,0,0,58777,0,0,0,0,0,67139,0,52688,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,25133,0,0,0,0,0,0,66869,0,0,0,0,0,0,0,65153,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,30147,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65994,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",EC- Electronics & Communication,51729,0,0,0,0,0,0,0,27457,0,0,0,0,0,0,50584,0,0,0,0,0,0,0,49574,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66873,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67319,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"RIE- Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",RB- Robotics and Automation Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66717,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",BB- Bio Technology and Biochemical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66947,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66040,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),50399,0,0,0,0,62506,46157,0,28146,0,0,0,0,0,0,46819,0,0,0,0,0,59236,0,43289,0,48174,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,31131,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66551,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",EC- Electronics & Communication,0,0,0,0,0,0,0,0,58427,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63058,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62869,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63338,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",FT- Food Technology,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56107,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SBC- Sree Buddha College of Engineering, Alappuzha",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66619,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",AU- Automobile Engineering,0,0,0,0,0,0,0,0,64512,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61591,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61652,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",CO- Computer Science & Engineering (Data Science),45646,0,0,0,0,43589,43492,36327,23159,0,0,0,31217,0,0,37459,0,0,0,0,0,0,0,29203,0,49570,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,29301,45231,0,0,0,43696,58076,32052,16632,0,42974,0,30404,0,0,28281,55661,0,0,0,0,65322,0,22203,0,48256,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",CT- Computer Science & Engineering (Artificial Intelligence),24409,0,0,0,0,40540,39770,32154,17878,0,0,0,56336,0,0,31795,38569,0,0,0,0,65685,0,20357,0,34462,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",EC- Electronics & Communication,48848,0,0,0,0,0,44297,39826,17706,0,0,0,38219,0,0,44019,0,0,0,0,0,0,0,34435,0,36747,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,28134,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65702,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",EV- Electronics Engineering (VLSI Design & Technology),0,0,0,0,0,0,0,0,28487,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57101,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCM- SCMS School of Engineering and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,51551,51922,30752,0,0,0,0,0,0,47429,0,0,0,0,0,0,0,46267,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",BB- Bio Technology and Biochemical Engineering,18864,0,0,0,0,37602,29072,20841,9603,0,0,0,17314,36924,0,21318,0,0,0,0,0,65239,0,14389,0,21681,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),13688,16991,0,0,0,0,12575,14392,6604,0,0,33210,9105,15037,0,9743,0,0,0,0,0,35898,0,8478,0,9865,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,9610,0,0,0,0,11532,12771,7983,5396,0,20624,56137,19848,12761,0,7346,0,36790,0,0,0,44558,0,6256,0,13923,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",EC- Electronics & Communication,11827,13346,0,0,0,22700,14137,11374,9238,0,31705,0,17624,14412,0,11274,0,0,0,0,0,41417,0,9012,0,9891,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",MA- Mechanical (Automobile),38989,41675,0,0,0,0,64142,43130,31277,0,0,0,54992,54635,0,38447,0,0,0,0,0,57496,0,36792,0,42592,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SCT- S C T College of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,21203,19316,0,0,0,42846,41613,22074,14185,0,32983,0,28372,28997,0,23094,0,0,0,0,0,52395,0,17867,0,22422,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SHR- Sahrdaya College of Engineering and Technology, Thrissur",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,14266,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65716,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SHR- Sahrdaya College of Engineering and Technology, Thrissur",BT- Bio Technology,0,0,0,0,0,0,0,0,16427,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64332,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SHR- Sahrdaya College of Engineering and Technology, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,20628,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46538,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SHR- Sahrdaya College of Engineering and Technology, Thrissur",CS- Computer Science & Engineering,50973,0,0,0,0,0,0,58782,21783,0,42113,0,0,0,0,46616,44249,0,0,0,0,63231,0,38531,0,0,0,0,0,0,0,0,0,0,60825,0,0,0,0
+"SHR- Sahrdaya College of Engineering and Technology, Thrissur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65395,0,0,0,0,0,0,0,0,0,0,50994,0,0,0,0
+"SHR- Sahrdaya College of Engineering and Technology, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,52511,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64865,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SIT- Sarabhai Institute of Science and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63405,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SIT- Sarabhai Institute of Science and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67359,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SIT- Sarabhai Institute of Science and Technology, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64182,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SIT- Sarabhai Institute of Science and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48657,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,34463,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52290,0,0,0,0,0,0,0,0,0,0,0,32544,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59093,0,0,0,0,0,0,0,0,0,0,0,55310,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",CS- Computer Science & Engineering,49145,34556,0,0,0,56268,0,43301,19506,0,0,0,32145,0,0,42932,58402,0,0,0,0,65735,0,25362,0,26376,0,0,0,0,0,0,0,0,0,29811,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,32082,14856,0,0,0,29643,0,0,59431,0,0,0,0,0,0,0,24038,45521,30813,0,0,0,0,0,0,0,0,0,33177,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,51798,28556,0,0,0,63087,0,0,0,0,0,0,0,0,49818,0,34250,0,0,0,0,0,0,0,0,0,0,0,36744,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",EC- Electronics & Communication,38980,0,0,0,0,65591,0,34663,22717,0,0,0,0,0,0,62143,0,0,0,0,0,0,0,32703,0,37458,0,0,0,0,0,0,0,0,0,45221,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,54050,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57725,0,0,0,0,0,0,0,0,0,0,0,49422,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,51152,34017,0,0,0,49781,0,0,0,66609,0,0,0,0,0,0,38463,0,0,0,0,0,0,0,0,0,0,0,47790,0,0,0
+"SJC- St Josephs College of Engineering and Technology, Palai",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,40612,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65793,0,0,0,0,0,0,0,0,0,0,0,48265,0,0,0
+"SNC- Sree Narayana Guru College of Engineering and Technology, Kannur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,40595,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64937,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNC- Sree Narayana Guru College of Engineering and Technology, Kannur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67246,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNC- Sree Narayana Guru College of Engineering and Technology, Kannur",CS- Computer Science & Engineering,60550,0,0,0,0,0,0,65964,39422,0,0,0,0,0,0,64846,0,0,0,0,0,64557,0,60457,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNC- Sree Narayana Guru College of Engineering and Technology, Kannur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,50214,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66172,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNC- Sree Narayana Guru College of Engineering and Technology, Kannur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64422,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNC- Sree Narayana Guru College of Engineering and Technology, Kannur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,33410,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64593,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,32387,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65694,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65972,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",CS- Computer Science & Engineering,52672,0,0,0,0,59693,61603,57547,29269,0,0,0,64174,0,0,64430,0,0,0,0,0,0,0,50419,0,51860,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,65736,34313,0,0,0,0,0,0,64678,0,0,0,0,0,0,0,60719,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,33567,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67044,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,61388,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65903,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",EV- Electronics Engineering (VLSI Design & Technology),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17919,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,51110,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65163,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNG- Sree Narayana Gurukulam College of Engineering, Ernakulam",SB- Naval Arch. & Ship Building Engineering,53779,0,0,0,0,0,52962,57910,29966,0,0,0,53913,0,0,57067,0,0,0,0,0,59861,0,50109,0,55382,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,43345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,0,33125,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66495,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65870,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,12987,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,51012,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",IC- Instrumentation & Control Engg.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50758,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNM- SNM Institute of Management and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,58674,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42329,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNP- Sree Narayana Institute of Technology, Adoor",BM- Bio Medical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45953,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNP- Sree Narayana Institute of Technology, Adoor",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,48313,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63640,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNP- Sree Narayana Institute of Technology, Adoor",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNP- Sree Narayana Institute of Technology, Adoor",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65223,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNP- Sree Narayana Institute of Technology, Adoor",MA- Mechanical (Automobile),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67308,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SNP- Sree Narayana Institute of Technology, Adoor",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66451,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SPT- Sreepathy Institute of Management and Technology, Palakkad",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,46253,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65446,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SPT- Sreepathy Institute of Management and Technology, Palakkad",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65893,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SPT- Sreepathy Institute of Management and Technology, Palakkad",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,32198,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66870,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SPT- Sreepathy Institute of Management and Technology, Palakkad",EC- Electronics & Communication,0,0,0,0,0,0,0,0,27978,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57171,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SPT- Sreepathy Institute of Management and Technology, Palakkad",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67373,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"SPT- Sreepathy Institute of Management and Technology, Palakkad",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67075,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",AJ- B.Tech Agricultural Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61867,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66929,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,32524,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66205,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,34945,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67450,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",EC- Electronics & Communication,0,0,0,0,0,0,0,0,47375,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61856,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63559,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STC- St Thomas Colllege of Engineering and Technology, Alappuzha",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,41295,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61542,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),67145,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66960,0,0,0,0,0,66759,0,63872,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,51204,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65713,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,34438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67065,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,37293,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64870,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,46549,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STI- St. Thomas Institute For Science and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,38483,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67249,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STM- St.Thomas College of Engineering and Technology,Kannur",CE- Civil Engineering,0,0,0,0,0,0,0,0,53409,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63004,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STM- St.Thomas College of Engineering and Technology,Kannur",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,43713,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63345,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STM- St.Thomas College of Engineering and Technology,Kannur",CS- Computer Science & Engineering,58784,0,0,0,0,0,0,66582,31891,0,0,0,0,0,0,58342,0,0,0,0,0,0,0,56595,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STM- St.Thomas College of Engineering and Technology,Kannur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,43436,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60628,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"STM- St.Thomas College of Engineering and Technology,Kannur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,42811,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64956,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCE- TOMS College of Engineering,Kottayam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,46393,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63857,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCE- TOMS College of Engineering,Kottayam",AO- Aeronautical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65004,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCE- TOMS College of Engineering,Kottayam",CH- Chemical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63676,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCE- TOMS College of Engineering,Kottayam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,66206,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCE- TOMS College of Engineering,Kottayam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56498,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",CB- Cyber Physical Systems,11998,18346,0,0,0,20033,20067,10975,4809,0,35892,51821,25816,0,0,10295,0,54712,0,0,0,60339,0,8955,0,12972,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",CE- Civil Engineering,12731,19122,0,0,0,44162,23977,13289,7496,0,15104,45725,26118,0,0,13080,0,0,0,0,0,32946,47343,11476,64574,14223,13301,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",CH- Chemical Engineering,18022,18793,0,43786,0,29322,18897,11425,5545,0,27239,29230,21086,0,0,11010,0,0,0,0,0,59724,0,8267,54854,11732,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",CS- Computer Science & Engineering,1121,4781,0,6368,0,3982,2482,1670,866,0,9582,14895,2278,0,0,1605,0,31490,0,0,0,16514,0,1087,15092,1161,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",EC- Electronics & Communication,2648,6204,0,0,0,6518,3774,2405,1428,0,3178,3280,4911,0,0,2850,0,32329,0,28873,0,17223,0,2042,60927,2975,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",EE- Electrical & Electronics,4775,17189,0,0,0,27807,9773,4651,3114,0,9165,31674,7460,0,0,5207,0,61326,0,0,0,29844,0,3800,66054,4833,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",ME- Mechanical Engineering,8798,16853,0,0,0,24048,14152,7740,4685,0,21503,49915,17070,0,0,6828,0,27833,9767,0,0,32290,0,5750,63921,8111,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCR- Government Engineering College, Thrissur",PE- Production Engineering,17963,0,0,0,0,23881,28028,21559,11173,0,49484,0,42762,0,0,17775,0,0,0,0,0,65996,0,15454,0,16416,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCT- Trinity College of Engineering, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,32713,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67115,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCT- Trinity College of Engineering, Thiruvananthapuram",CY- Computer Science and Engineering (Cyber Security),67016,0,0,0,0,0,0,0,48106,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66972,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCT- Trinity College of Engineering, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,46472,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64425,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCT- Trinity College of Engineering, Thiruvananthapuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,42159,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66927,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TCT- Trinity College of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,54969,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56941,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TEC- Travancore Engineering College, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61359,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TJE- Thejus Engineering College, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55844,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TJE- Thejus Engineering College, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,40168,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65682,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TJE- Thejus Engineering College, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62479,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TJE- Thejus Engineering College, Thrissur",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63615,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TJE- Thejus Engineering College, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,61444,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66513,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",BM- Bio Medical Engineering,57956,45690,0,0,0,0,0,56809,12958,0,0,0,42322,0,0,48099,0,0,0,0,0,0,0,39202,0,40845,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,22148,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57160,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63899,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,28516,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67251,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",CT- Computer Science & Engineering (Artificial Intelligence),0,0,0,0,0,0,0,65723,21661,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62433,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",FT- Food Technology,0,0,0,0,0,0,0,0,40983,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65815,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKI- T K M Institute of Technology, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,28793,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62529,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",CE- Civil Engineering,16321,15210,0,0,0,47700,0,15422,8320,0,0,58070,18822,0,0,13476,0,0,0,0,0,48715,40916,11941,63399,17960,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",CH- Chemical Engineering,14608,15254,0,0,0,37246,0,12834,7138,0,0,0,24361,0,0,11305,0,0,0,0,22324,65805,0,9941,0,11101,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",CS- Computer Science & Engineering,2922,4327,0,11289,0,6492,0,3041,1693,0,4754,19760,4337,0,0,2697,0,65832,0,0,6097,22379,0,2279,0,4518,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",CT- Computer Science & Engineering (Artificial Intelligence),3533,0,0,0,0,15047,0,3659,1793,0,0,0,4734,0,0,3969,0,56102,0,0,0,23048,0,3268,0,6065,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",EC- Electronics & Communication,3564,5306,0,0,53230,14868,0,3811,2536,0,3632,26915,7788,0,0,3336,0,0,0,5068,0,22576,0,3102,0,3493,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",EE- Electrical & Electronics,6852,14295,0,0,0,28054,0,6846,4596,0,21763,61025,10863,0,0,6825,0,0,0,0,7317,48031,7237,6008,61974,7343,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",EL- Electrical and Computer Engineering,9114,0,0,0,0,20747,8036,6419,3707,0,23411,63315,8783,0,0,7289,0,0,7821,0,0,61747,0,4272,0,7883,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKM- T K M College of Engineering, Kollam",ME- Mechanical Engineering,14081,45820,0,24253,0,36558,0,12195,6883,0,25400,61910,24836,0,0,11148,0,0,0,0,0,58677,0,9298,64343,10370,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKR- College of Engineering, Trikaripur",CE- Civil Engineering,0,0,0,0,0,0,0,0,31573,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64101,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKR- College of Engineering, Trikaripur",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66248,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKR- College of Engineering, Trikaripur",CS- Computer Science & Engineering,31669,64337,61418,0,0,37941,48545,35883,14400,0,54115,0,0,64563,0,36724,0,0,0,0,0,65615,0,31044,38975,36963,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKR- College of Engineering, Trikaripur",CT- Computer Science & Engineering (Artificial Intelligence),48596,0,64798,0,0,0,60752,63517,0,0,0,0,0,0,0,57537,0,0,0,0,0,0,0,47360,0,64064,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKR- College of Engineering, Trikaripur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,23226,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66426,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TKR- College of Engineering, Trikaripur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,37646,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67317,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",CE- Civil Engineering,62628,0,0,0,0,0,0,64560,26899,0,0,0,0,0,0,65280,0,0,0,0,0,67024,0,60495,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",CS- Computer Science & Engineering,19070,56631,58441,0,0,40792,31351,19908,11783,0,32316,0,64330,28300,0,19585,0,0,0,0,0,67321,0,17098,0,20314,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",EC- Electronics & Communication,31765,0,62175,0,0,33047,55332,33579,18655,0,0,0,60694,0,0,32138,0,0,0,0,0,66545,0,27377,0,32197,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",EE- Electrical & Electronics,59356,0,0,0,0,0,0,56937,23038,0,0,0,0,0,0,62100,0,0,0,0,0,64270,0,52470,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",ES- Electronics and Computer Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66874,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",IT- Information Technology,53138,0,0,0,0,63341,43047,45702,18849,0,0,0,0,0,0,47004,0,0,0,0,0,67274,0,41862,0,46518,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TLY- College of Engineering,Thalassery, Kannur",ME- Mechanical Engineering,53460,0,0,0,0,0,63215,55245,21307,0,60279,0,0,0,0,54062,0,0,0,0,0,67083,0,49913,0,54340,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,54758,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62335,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",CS- Computer Science & Engineering,38339,60858,0,0,0,45653,43247,53781,20697,0,0,52001,50018,0,0,43669,61865,0,0,0,0,66244,0,32863,0,46602,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",EC- Electronics & Communication,40715,0,0,0,0,0,53274,59250,25284,0,0,0,40740,0,0,39327,61100,0,0,0,0,0,0,34521,0,43210,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39805,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",EL- Electrical and Computer Engineering,0,0,0,0,0,0,0,0,44751,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62250,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",FS- Safety & Fire Engineering,0,0,0,0,0,0,0,0,23033,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65743,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",IT- Information Technology,0,0,0,0,0,0,0,0,46341,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66688,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,24034,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66422,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TOC- Toc H Institute of Science and Technology, Ernakulam",RB- Robotics and Automation Engineering,0,0,0,0,0,0,0,0,26186,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64417,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",CE- Civil Engineering,19269,18336,0,0,0,41816,26062,18158,11575,0,0,56198,23850,0,0,17770,0,0,0,0,0,44289,0,15312,0,25062,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",EC- Electronics & Communication,6247,4438,0,44153,0,14334,7662,5536,3617,0,30998,0,10519,0,0,5719,0,0,0,0,0,24742,0,4322,0,5116,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",EE- Electrical & Electronics,10428,0,0,0,0,30187,12299,11086,3171,0,0,53470,18393,0,0,8909,0,0,0,0,0,48515,0,8409,0,9396,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",IT- Information Technology,15397,0,0,0,0,32850,17638,15121,7013,0,0,0,26956,0,0,12414,0,37516,44786,0,0,59277,20883,9924,0,10807,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TRV- Government Engineering College Barton Hill, Thiruvananthapuram",ME- Mechanical Engineering,16873,15664,0,0,0,38890,17807,14519,9328,0,47985,46030,19722,0,0,14324,0,0,0,0,0,53949,0,12743,0,13535,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",AE- Applied Electronics & Instrumentation,4011,7721,0,0,0,12340,5988,2963,1618,0,2637,30093,4616,0,0,3163,0,0,0,0,0,34707,0,2237,0,4139,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",CE- Civil Engineering,9885,8021,0,19095,0,28231,12192,10825,4411,0,14388,12328,10245,0,0,8811,0,66281,15607,0,14373,35949,14753,6642,66768,12309,8048,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",CS- Computer Science & Engineering,970,1927,0,44739,0,3882,1851,1329,369,0,1288,6325,1031,0,0,863,0,17291,0,0,0,15188,0,571,19997,1106,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",EC- Electronics & Communication,1080,2090,0,0,0,4965,2411,1228,496,0,1662,3247,2152,0,0,1211,0,60786,0,0,0,13077,0,840,47926,1048,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",EE- Electrical & Electronics,2538,2295,0,0,0,7876,4522,2795,1497,0,14788,39287,3601,0,0,3050,0,46782,0,3078,0,17841,2689,2153,62817,4106,3415,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",EL- Electrical and Computer Engineering,2668,6167,0,0,0,5202,5530,2542,1355,0,8090,10172,7606,0,0,2486,0,0,0,0,0,50182,0,1966,0,2485,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",IE- Industrial Engineering,12658,41092,0,52621,0,18397,15334,12122,5687,0,24905,0,12602,0,0,10253,0,0,0,0,0,58656,0,8619,0,9075,0,0,0,0,0,0,0,0,0,0,0,0,0
+"TVE- College of Engineering, Thiruvananthapuram",ME- Mechanical Engineering,3993,8585,0,0,0,8224,7577,4318,1988,0,11489,11418,7975,0,0,3734,0,0,0,0,4451,23190,0,2974,65544,4530,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCC- Institute of Engineering and Technology, Malappuram",CS- Computer Science & Engineering,43636,49801,0,0,0,58464,66158,44344,15068,0,0,0,0,0,0,41663,0,0,0,0,0,65056,0,33525,0,36992,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCC- Institute of Engineering and Technology, Malappuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,20955,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65611,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCC- Institute of Engineering and Technology, Malappuram",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66822,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCC- Institute of Engineering and Technology, Malappuram",EP- Electronics and Computer Science,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65661,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCC- Institute of Engineering and Technology, Malappuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67221,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCC- Institute of Engineering and Technology, Malappuram",PT- Printing Technology,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65561,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCE- University College of Engineering,Thodupuzha",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,25209,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66602,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCE- University College of Engineering,Thodupuzha",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,20284,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66578,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCE- University College of Engineering,Thodupuzha",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,27703,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63301,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCE- University College of Engineering,Thodupuzha",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62671,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCE- University College of Engineering,Thodupuzha",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62137,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCE- University College of Engineering,Thodupuzha",PO- Polymer Engg.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63970,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCK- University College of Engineering, Kariavattom, Thiruvananthapuram",CS- Computer Science & Engineering,31297,36633,0,0,0,63621,36550,39428,14323,0,39219,66016,52055,50366,0,35056,0,0,0,0,0,57293,0,27658,0,34575,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCK- University College of Engineering, Kariavattom, Thiruvananthapuram",EC- Electronics & Communication,42328,0,0,0,0,0,63824,44093,16413,0,0,0,57273,58764,0,54775,0,0,0,0,0,62548,0,29244,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UCK- University College of Engineering, Kariavattom, Thiruvananthapuram",IT- Information Technology,0,0,0,0,0,0,0,0,32173,0,0,0,0,44798,0,0,0,0,0,0,0,0,0,67015,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,33117,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66128,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,35454,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60305,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,29746,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67185,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,64819,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,22821,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64569,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,53802,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66714,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UKP- UKF College of Engineering and Technology, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,41360,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67477,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UNT- Universal Engineering College, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,49420,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62522,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UNT- Universal Engineering College, Thrissur",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,34172,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66369,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UNT- Universal Engineering College, Thrissur",EC- Electronics & Communication,0,0,0,0,0,0,0,0,45540,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62401,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UNT- Universal Engineering College, Thrissur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62055,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"UNT- Universal Engineering College, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,57152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63043,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAK- Vidya Academy of Science and Technology, Thiruvananthapuram",CE- Civil Engineering,0,0,0,0,0,0,0,0,24511,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAK- Vidya Academy of Science and Technology, Thiruvananthapuram",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,26797,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65431,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAK- Vidya Academy of Science and Technology, Thiruvananthapuram",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67422,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAK- Vidya Academy of Science and Technology, Thiruvananthapuram",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,52698,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67232,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAS- Vidya Academy of Science and Technology, Thrissur",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,61088,22802,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60410,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAS- Vidya Academy of Science and Technology, Thrissur",CE- Civil Engineering,0,0,0,0,0,0,0,0,28237,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65449,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAS- Vidya Academy of Science and Technology, Thrissur",CS- Computer Science & Engineering,49753,0,0,0,0,54679,59799,49909,23636,0,50381,0,0,0,0,56160,65405,0,0,0,0,67172,0,41374,0,46200,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAS- Vidya Academy of Science and Technology, Thrissur",EC- Electronics & Communication,56437,0,0,0,0,0,42386,49488,22156,0,0,0,0,0,0,58991,0,0,0,0,0,65346,0,33914,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAS- Vidya Academy of Science and Technology, Thrissur",EE- Electrical & Electronics,61385,0,0,0,0,0,62281,58113,19197,0,0,0,0,0,0,0,66282,0,0,0,0,0,0,48981,0,56526,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VAS- Vidya Academy of Science and Technology, Thrissur",ME- Mechanical Engineering,0,0,0,0,0,0,64726,66821,36032,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56436,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VDA- College of Engineering, Vadakara",CE- Civil Engineering,0,0,0,0,0,0,0,0,35624,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63038,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VDA- College of Engineering, Vadakara",CS- Computer Science & Engineering,26278,0,55188,0,0,0,44756,25231,11805,0,0,0,0,36091,0,23887,0,0,0,0,0,51183,0,21797,0,42529,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VDA- College of Engineering, Vadakara",EC- Electronics & Communication,63481,0,0,0,0,0,50039,49546,21931,0,0,0,0,0,0,56120,0,0,0,0,0,0,0,46495,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VDA- College of Engineering, Vadakara",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,29739,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67039,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VDA- College of Engineering, Vadakara",IT- Information Technology,0,0,0,0,0,0,0,0,35794,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67247,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VIT- VISAT Engineering College, Ernakulam",CL- Computer Science and Engineering (Artificial Intelligence and Machine Learning),0,0,0,0,0,0,0,0,37591,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63946,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VIT- VISAT Engineering College, Ernakulam",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,64632,0,0,0,0,0,0,0,0,0,0,0,0,0,0,52173,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VIT- VISAT Engineering College, Ernakulam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,56515,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VIT- VISAT Engineering College, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63634,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VIT- VISAT Engineering College, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55395,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",AD- Artificial Intelligence and Data Science,0,0,0,0,0,50218,0,64278,15095,0,0,0,0,0,0,38302,0,0,0,0,0,0,0,37251,0,55814,0,0,0,0,0,0,0,0,0,0,50305,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66861,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",CG- Computer Science and Design,0,0,0,0,0,0,0,0,30558,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61843,0,0,0,0,0,0,0,0,0,0,0,0,66585,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",CS- Computer Science & Engineering,37498,33157,0,0,0,0,0,43662,18112,0,0,0,33948,0,0,36588,0,0,0,0,0,62851,0,28001,0,0,0,0,0,0,0,0,0,0,0,0,43109,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,21957,0,0,0,0,0,0,51769,0,0,0,0,0,0,0,45631,63771,0,0,0,0,0,0,0,0,0,0,0,47212,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,58153,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",IT- Information Technology,0,0,0,0,0,0,0,0,31677,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61996,0,0,0,0,0,0,0,0,0,0,0,0,65826,0,0
+"VJC- Viswajyothi College of Engineering and Technology, Ernakulam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,34323,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66122,0,0,0,0,0,0,0,0,0,0,0,0,64323,0,0
+"VKE- Valia Koonambaikulathamma College of Engineering and Technology, Parippally",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65034,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VKE- Valia Koonambaikulathamma College of Engineering and Technology, Parippally",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,40499,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65032,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VKE- Valia Koonambaikulathamma College of Engineering and Technology, Parippally",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,50241,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63188,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VKE- Valia Koonambaikulathamma College of Engineering and Technology, Parippally",EC- Electronics & Communication,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64943,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VKE- Valia Koonambaikulathamma College of Engineering and Technology, Parippally",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65829,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VKE- Valia Koonambaikulathamma College of Engineering and Technology, Parippally",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65084,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",AD- Artificial Intelligence and Data Science,0,0,0,0,0,0,0,0,21470,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66083,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",BE- Computer Science & Engineering and Business Systems,0,0,0,0,0,0,0,0,40624,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64645,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",CE- Civil Engineering,0,0,0,0,0,0,0,0,17515,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67193,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",CG- Computer Science and Design,0,0,0,0,0,0,0,0,36231,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63477,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",CS- Computer Science & Engineering,42311,0,0,0,0,0,0,62971,20710,0,50347,0,0,0,0,63507,54028,0,0,0,0,64203,0,36195,0,57145,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",CY- Computer Science and Engineering (Cyber Security),0,0,0,0,0,0,0,0,16786,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60161,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",EC- Electronics & Communication,48428,0,0,0,0,0,0,56930,15001,0,0,0,0,0,0,53561,0,0,0,0,0,0,0,39601,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,23598,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62041,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VML- Vimal Jyothi Engineering College, Kannur",ME- Mechanical Engineering,0,0,0,0,0,0,0,61602,22102,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60402,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VPE- Mahaguru Institute of Technology, Mavelikkara, Alappuzha",AH- Artificial Intelligence and Machine Learning,0,0,0,0,0,0,0,0,52789,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66433,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VPE- Mahaguru Institute of Technology, Mavelikkara, Alappuzha",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,61427,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VPE- Mahaguru Institute of Technology, Mavelikkara, Alappuzha",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65033,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VPE- Mahaguru Institute of Technology, Mavelikkara, Alappuzha",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,48234,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66838,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VPE- Mahaguru Institute of Technology, Mavelikkara, Alappuzha",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66166,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VPE- Mahaguru Institute of Technology, Mavelikkara, Alappuzha",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67458,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VVT- Veda Vyasa Institute of Technology, Malappuram.",CE- Civil Engineering,0,0,0,0,0,0,0,0,53079,0,0,0,0,0,0,0,0,0,0,0,0,0,0,59507,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VVT- Veda Vyasa Institute of Technology, Malappuram.",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66891,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"VVT- Veda Vyasa Institute of Technology, Malappuram.",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66332,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"WYD- Government Engineering College, Wayanad",CS- Computer Science & Engineering,15979,34338,0,0,0,49236,35049,16776,6633,56979,0,0,48378,0,0,11997,0,0,12932,0,0,49520,0,8197,56708,27589,0,0,0,0,0,0,0,0,0,0,0,0,0
+"WYD- Government Engineering College, Wayanad",CV- Civil and Environmental Engineering,36422,0,0,0,0,0,46967,38285,19413,0,57588,0,0,0,0,34645,0,0,0,0,0,57448,0,32931,0,34277,0,0,0,0,0,0,0,0,0,0,0,0,0
+"WYD- Government Engineering College, Wayanad",EC- Electronics & Communication,26620,36775,0,0,0,61051,46429,23691,12453,0,60570,0,62487,0,0,16362,0,0,0,0,0,62132,46342,14810,0,32616,0,0,0,0,0,0,0,0,0,0,0,0,0
+"WYD- Government Engineering College, Wayanad",EE- Electrical & Electronics,61044,0,0,0,0,0,63609,28410,14346,0,0,0,0,0,0,22517,0,0,0,0,0,63297,0,21495,0,39176,0,0,0,0,0,0,0,0,0,0,0,0,0
+"WYD- Government Engineering College, Wayanad",ME- Mechanical Engineering,59379,44535,0,0,0,67326,67353,33971,21700,0,0,0,48965,0,0,27865,0,0,0,0,0,67046,0,25687,0,36659,0,0,0,0,0,0,0,0,0,0,0,0,0
+"YCE- Younus College of Engineering and Technology, Kollam",CE- Civil Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,64701,0,0,0,0,0,0,0,0,65521,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"YCE- Younus College of Engineering and Technology, Kollam",CO- Computer Science & Engineering (Data Science),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60158,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"YCE- Younus College of Engineering and Technology, Kollam",CS- Computer Science & Engineering,0,0,0,0,0,0,0,0,35946,0,0,0,0,0,27829,0,0,0,0,0,0,0,0,63992,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"YCE- Younus College of Engineering and Technology, Kollam",EC- Electronics & Communication,0,0,0,0,0,0,0,0,28080,0,0,0,0,0,0,0,0,0,0,0,0,0,0,62359,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"YCE- Younus College of Engineering and Technology, Kollam",EE- Electrical & Electronics,0,0,0,0,0,0,0,0,44606,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66416,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"YCE- Younus College of Engineering and Technology, Kollam",ME- Mechanical Engineering,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48863,0,0,0,0,0,0,0,0,65065,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
